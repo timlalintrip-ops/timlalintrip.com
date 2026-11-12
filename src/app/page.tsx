@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { BookingCta } from "@/components/booking/BookingCta";
 import { ActivitiesSection } from "@/components/home/ActivitiesSection";
 import { DestinationIntro } from "@/components/home/DestinationIntro";
+import { DestinationsSection } from "@/components/home/DestinationsSection";
 import { GalleryPreview } from "@/components/home/GalleryPreview";
 import { Hero } from "@/components/home/Hero";
 import { WhyChoose } from "@/components/home/WhyChoose";
@@ -28,6 +29,7 @@ export default function HomePage() {
       />
       <Hero />
       <ActivitiesSection />
+      <DestinationsSection />
       <WhyChoose />
       <ReviewsSection
         reviews={guestReviews}

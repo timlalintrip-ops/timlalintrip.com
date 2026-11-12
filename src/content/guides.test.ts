@@ -1,12 +1,23 @@
 import { describe, expect, it } from "vitest";
 import { getActivityBySlug, getActivityPath, getPublishedActivities } from "./activities";
+import { getDestinationPath, getPublishedDestinations } from "./destinations";
 import { getGuideBySlug, getGuidePath, getPublishedGuides, parseRichText } from "./guides";
 
 const guides = getPublishedGuides();
-const staticPaths = new Set(["/", "/activities", "/about-us", "/travel-guide", "/book-now", "/gallery", "/contact"]);
+const staticPaths = new Set([
+  "/",
+  "/activities",
+  "/destinations",
+  "/about-us",
+  "/travel-guide",
+  "/book-now",
+  "/gallery",
+  "/contact",
+]);
 const knownPaths = new Set([
   ...staticPaths,
   ...getPublishedActivities().map(getActivityPath),
+  ...getPublishedDestinations().map(getDestinationPath),
   ...guides.map(getGuidePath),
 ]);
 
@@ -31,10 +42,13 @@ describe("travel guides", () => {
     expect(guide.metaTitle.length).toBeLessThanOrEqual(47);
     expect(guide.metaDescription.length).toBeGreaterThanOrEqual(110);
     expect(guide.metaDescription.length).toBeLessThanOrEqual(170);
-    expect(guide.heroImage.src).toBeTruthy();
+    expect(guide.heroImage).toBeTruthy();
+    expect(guide.heroImage.alt.length).toBeGreaterThan(0);
     for (const section of guide.sections) {
-      if (section.image) expect(section.image.src).toBeTruthy();
-      expect(section.image?.id).not.toBe(guide.heroImage.id);
+      if (section.image) {
+        expect(section.image.alt.length).toBeGreaterThan(0);
+        expect(section.image.id).not.toBe(guide.heroImage.id);
+      }
     }
     expect(guide.publishedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   });

@@ -2,6 +2,7 @@
 
 import { headers } from "next/headers";
 import { getActivityBySlug } from "@/content/activities";
+import { getDestinationBySlug } from "@/content/destinations";
 import { deliverBookingEnquiry, isBookingDeliveryConfigured } from "@/lib/booking/delivery";
 import { consumeEnquiryAllowance, getClientKey } from "@/lib/booking/rate-limit";
 import { absoluteUrl } from "@/lib/site-config";
@@ -96,7 +97,9 @@ export async function submitBookingEnquiry(
   const activityName =
     enquiry.activity === GENERAL_ENQUIRY
       ? "Not sure yet"
-      : (getActivityBySlug(enquiry.activity)?.shortName ?? enquiry.activity);
+      : (getActivityBySlug(enquiry.activity)?.shortName ??
+        getDestinationBySlug(enquiry.activity)?.shortName ??
+        enquiry.activity);
 
   const delivery = await deliverBookingEnquiry({
     ...enquiry,

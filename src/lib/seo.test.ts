@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import sitemap from "@/app/sitemap";
 import robots from "@/app/robots";
 import { getActivitiesHubFaqs, getActivityPath, getPublishedActivities } from "@/content/activities";
+import { getDestinationPath, getPublishedDestinations } from "@/content/destinations";
 import { getGuidePath, getPublishedGuides, parseRichText, stripRichText } from "@/content/guides";
 import { destinationContent } from "@/content/home";
 import { legalReview } from "@/content/legal";
@@ -18,6 +19,7 @@ import {
 } from "@/lib/structured-data";
 
 const activities = getPublishedActivities();
+const destinations = getPublishedDestinations();
 const guides = getPublishedGuides();
 const sitemapEntries = sitemap();
 const sitemapUrls = sitemapEntries.map((entry) => entry.url);
@@ -104,10 +106,11 @@ describe("sitemap and robots", () => {
 });
 
 describe("metadata inventory", () => {
-  it("keeps activity, guide and static titles unique so they do not cannibalise each other", () => {
+  it("keeps activity, destination, guide and static titles unique so they do not cannibalise each other", () => {
     const titles = [
       ...Object.values(staticPageSeo).map((page) => page.title),
       ...activities.map((activity) => activity.metaTitle),
+      ...destinations.map((destination) => destination.metaTitle),
       ...guides.map((guide) => guide.metaTitle),
     ];
     expect(new Set(titles).size).toBe(titles.length);
@@ -124,12 +127,14 @@ describe("internal links used for SEO hubs", () => {
     const known = new Set([
       "/",
       "/activities",
+      "/destinations",
       "/about-us",
       "/travel-guide",
       "/book-now",
       "/gallery",
       "/contact",
       ...activities.map(getActivityPath),
+      ...destinations.map(getDestinationPath),
       ...guides.map(getGuidePath),
     ]);
 
@@ -169,5 +174,12 @@ describe("structured data", () => {
     expect(trip.review).toBeUndefined();
     expect(organizationSchema().address).toBeUndefined();
     expect(touristAttractionSchema().description).not.toBe(siteConfig.description);
+  });
+
+  it("does not attach the Timlalin itinerary to day-trip activities", () => {
+    const dayTrip = activities.find((activity) => activity.kind === "day-trip");
+    expect(dayTrip).toBeDefined();
+    const trip = touristTripSchema(dayTrip!, getActivityPath(dayTrip!));
+    expect(trip.itinerary).toBeUndefined();
   });
 });

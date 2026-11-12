@@ -59,16 +59,24 @@ export function touristAttractionSchema(imageUrl?: string): JsonLdObject {
   };
 }
 
-/** Bookable activity. Prices stay in visible copy; Offer markup is omitted for "from" prices. */
-export function touristTripSchema(activity: Activity, path: string): JsonLdObject {
+type TripSchemaInput = {
+  name: string;
+  metaDescription: string;
+  heroImage: { src?: string };
+  kind?: "dunes" | "day-trip";
+};
+
+/** Bookable activity or day trip. Prices stay in visible copy; Offer markup is omitted for "from" prices. */
+export function touristTripSchema(trip: Activity | TripSchemaInput, path: string): JsonLdObject {
+  const isDunesActivity = trip.kind !== "day-trip";
   return {
     "@type": "TouristTrip",
-    name: activity.name,
-    description: activity.metaDescription,
+    name: trip.name,
+    description: trip.metaDescription,
     url: absoluteUrl(path),
-    ...(activity.heroImage.src ? { image: [absoluteUrl(activity.heroImage.src)] } : {}),
+    ...(trip.heroImage.src ? { image: [absoluteUrl(trip.heroImage.src)] } : {}),
     provider: { "@id": organizationId },
-    itinerary: { "@id": attractionId },
+    ...(isDunesActivity ? { itinerary: { "@id": attractionId } } : {}),
   };
 }
 

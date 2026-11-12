@@ -92,20 +92,22 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
             };
   const faqs = activity.faqs ?? [];
   const reviews = getReviewsForActivity(activity.slug);
+  const isDunesActivity = activity.kind !== "day-trip";
 
   return (
     <>
       <JsonLd
         data={jsonLdGraph(
           organizationSchema(),
-          touristAttractionSchema(),
-          touristTripSchema(activity, path),
+          ...(isDunesActivity
+            ? [touristAttractionSchema(), touristTripSchema(activity, path)]
+            : [touristTripSchema(activity, path)]),
           breadcrumbSchema(breadcrumbs),
           ...(faqs.length > 0 ? [faqSchema(faqs)] : []),
         )}
       />
       <PageHero
-        eyebrow="Activity"
+        eyebrow={isDunesActivity ? "Activity" : "Day trip"}
         title={activity.name}
         intro={activity.intro}
         breadcrumbs={breadcrumbs}

@@ -25,4 +25,8 @@ export const keywordLandingPages = [
   { query: "best time to visit Timlalin Dunes", path: "/travel-guide/best-time-to-visit-timlalin-dunes", intent: "informational" },
   { query: "quad vs buggy Timlalin", path: "/travel-guide/quad-or-buggy-timlalin", intent: "informational" },
   { query: "Timlalin dunes from Taghazout", path: "/travel-guide/timlalin-dunes-from-taghazout-and-imsouane", intent: "informational" },
+  { query: "Paradise Valley Agadir", path: "/destinations/paradise-valley", intent: "informational" },
+  { query: "Crocoparc Agadir", path: "/destinations/crocoparc", intent: "informational" },
+  { query: "Souss-Massa National Park", path: "/destinations/souss-massa-national-park", intent: "informational" },
+  { query: "horse riding Agadir", path: "/activities/horse-riding-agadir", intent: "commercial" },
 ] as const;

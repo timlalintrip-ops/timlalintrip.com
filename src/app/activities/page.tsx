@@ -56,7 +56,7 @@ export default function ActivitiesPage() {
       <PageHero
         eyebrow="Activities"
         title="Activities in the Timlalin Dunes"
-        intro="Sandboarding, quad biking, buggy and camel rides, a canyon walk, sunset tea or a Moroccan dinner — each experience shows a different side of the coastal dunes near Tamri, about 60 km north of Agadir. Starting prices from €10; you pay on arrival."
+        intro="Sandboarding, quad biking, buggy and camel rides, a canyon walk, sunset tea, Moroccan dinner or horse riding near Agadir — each experience shows a different side of the region. Dune activities near Tamri start from €10; you pay on arrival."
         breadcrumbs={breadcrumbs}
         image={media.activitiesHero}
       />
@@ -70,8 +70,9 @@ export default function ActivitiesPage() {
             <li className="border-t border-charcoal/20 pt-6">
               <h3 className="text-title font-semibold">Where you meet</h3>
               <p className="mt-3 leading-relaxed text-muted">
-                The Timlalin Dunes near Tamri, about 60 km north of Agadir on the N1. Hotel pickup from Agadir,
-                Taghazout or Imsouane can be added as an extra.
+                Most activities meet at the Timlalin Dunes near Tamri, about 60 km north of Agadir on the N1. Horse
+                riding uses a ranch near Agadir. Hotel pickup from Agadir, Taghazout or Imsouane can be added as an
+                extra.
               </p>
               {fromAgadirGuide && (
                 <p className="mt-4">

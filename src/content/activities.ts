@@ -42,11 +42,18 @@ export type Activity = {
   faqs?: Faq[];
   relatedSlugs: string[];
   relatedGuideSlugs?: string[];
+  /**
+   * Dune experiences use Timlalin place schema. Day trips near Agadir do not.
+   * Defaults to "dunes" when omitted.
+   */
+  kind?: "dunes" | "day-trip";
   published: boolean;
 };
 
 const meetingPoint = "Timlalin Dunes, near Tamri — about 60 km north of Agadir on the N1 coastal road";
 const hotelPickup = "Hotel pickup from Agadir, Taghazout or Imsouane available as an extra — tell us where you are staying";
+const dayTripPickup =
+  "Hotel pickup from Agadir, Taghazout, Tamraght or Anza can be arranged — tell us where you are staying when you enquire";
 const payOnArrival = "No advance payment: you pay on arrival. Send an enquiry and we confirm availability by email.";
 
 /** Short pointer to the directions guides — full route copy lives on those pages. */
@@ -458,6 +465,68 @@ const activities: Activity[] = [
     ],
     relatedSlugs: ["sunset-tea", "camel-ride", "canyon-tour"],
     relatedGuideSlugs: ["moroccan-dinner-in-the-dunes", "romantic-things-to-do-near-agadir", "watching-the-sunset-at-timlalin-dunes"],
+    published: true,
+  },
+  {
+    slug: "horse-riding-agadir",
+    name: "Horse Riding near Agadir",
+    shortName: "Horse Riding",
+    summary:
+      "A gentle guided horse ride near Agadir through eucalyptus woodland toward the Souss river — with mint tea afterwards when arranged.",
+    metaTitle: "Horse Riding near Agadir & Taghazout",
+    metaDescription:
+      "Horse riding near Agadir: guided ride through eucalyptus trees toward the Souss river, with hotel pickup. Enquire for availability and price.",
+    intro:
+      "Horse riding near Agadir is a calm way to see the Souss river landscapes: a short transfer to a local ranch, a guided ride, and time for mint tea before the return.",
+    overview: [
+      "After hotel pickup, a short drive takes you to a ranch near the king's palace area. You meet your horse, then ride at a gentle pace through eucalyptus trees and open countryside toward the Souss river — a quiet contrast to quad bikes and busy beach days.",
+      "Depending on the season, the river and wetlands can offer birdlife, including flamingos. Rides are led by a local guide; mention your experience level and ages in your enquiry so we can confirm suitability.",
+      "Duration, price and whether mint tea or snacks are included are confirmed when you [enquire](/book-now). Pickup from Agadir, Taghazout, Tamraght or Anza can be arranged. Combine with a [Timlalin camel ride](/activities/camel-ride) or visit [Paradise Valley](/destinations/paradise-valley) and [Crocoparc](/destinations/crocoparc) on other days.",
+    ],
+    expectations: [
+      {
+        title: "Guided countryside ride",
+        text: "Ride through eucalyptus woodland and open land toward the Souss river with a local guide.",
+      },
+      {
+        title: "Wildlife along the way",
+        text: "Watch for birds and wetland life near the river — flamingos are possible depending on season.",
+      },
+      {
+        title: "Easy half-day",
+        text: "Hotel pickup, the ride itself and a short tea stop make a relaxed outing from Agadir or Taghazout.",
+      },
+    ],
+    heroImage: media.horseRiding,
+    galleryImages: [media.horseRiding, media.horseRidingRiver],
+    practical: {
+      meetingPoint: "Local ranch near Agadir (Souss river area) — confirmed when you enquire",
+      transport: dayTripPickup,
+      inclusions: ["Local guide", "Horse for the ride"],
+      whatToBring: [
+        "Closed shoes suitable for riding",
+        "Trousers or long shorts",
+        "Sunscreen and water",
+        "A light layer if riding late in the day",
+      ],
+      bookingNotes: payOnArrival,
+    },
+    faqs: [
+      {
+        question: "Do I need horse-riding experience?",
+        answer:
+          "Beginners are often welcome on a calm guided ride. Tell us your experience level and the ages in your group when you enquire so we can confirm what is suitable.",
+      },
+      {
+        question: "Where does the horse ride start?",
+        answer:
+          "Rides typically start from a ranch near Agadir by the Souss river area after a short hotel transfer. Exact meeting details are confirmed in our reply.",
+      },
+      paymentFaq,
+    ],
+    relatedSlugs: ["camel-ride", "sunset-tea", "sandboarding-timlalin"],
+    relatedGuideSlugs: ["things-to-do-near-agadir", "choosing-a-desert-activity"],
+    kind: "day-trip",
     published: true,
   },
 ];

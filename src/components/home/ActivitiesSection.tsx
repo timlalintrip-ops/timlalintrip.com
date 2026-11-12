@@ -13,11 +13,11 @@ export function ActivitiesSection() {
             <div>
               <p className="eyebrow mb-4 text-orange-deep">Experiences</p>
               <h2 id="activities-title" className="text-headline font-semibold">
-                Seven ways to explore the dunes
+                Ways to explore the dunes
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-muted">
-                From fast rides to slow evenings, choose one experience or combine several into a full day on the
-                Timlalin coast.
+                From fast rides to slow evenings and horse riding near Agadir — choose one experience or combine
+                several into a full day.
               </p>
             </div>
             <ButtonLink href="/activities" variant="outline-dark" withArrow className="self-start">

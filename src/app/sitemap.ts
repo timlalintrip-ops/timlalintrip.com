@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getActivityPath, getPublishedActivities } from "@/content/activities";
+import { getDestinationPath, getPublishedDestinations } from "@/content/destinations";
 import { getGuidePath, getPublishedGuides } from "@/content/guides";
 import { legalReview } from "@/content/legal";
 import { galleryImages, hasRealPhoto, isGalleryIndexable } from "@/content/media";
@@ -30,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: Entry[] = [
     page("/", "weekly", 1),
     page("/activities", "weekly", 0.9),
+    page("/destinations", "weekly", 0.8),
     page("/travel-guide", "weekly", 0.8),
     page("/book-now", "monthly", 0.8),
     page("/about-us", "monthly", 0.6),
@@ -58,6 +60,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
         0.9,
         SITE_UPDATED_AT,
         activity.heroImage.src ? [absoluteUrl(activity.heroImage.src)] : undefined,
+      ),
+    ),
+    ...getPublishedDestinations().map((destination) =>
+      page(
+        getDestinationPath(destination),
+        "monthly",
+        0.75,
+        SITE_UPDATED_AT,
+        destination.heroImage.src ? [absoluteUrl(destination.heroImage.src)] : undefined,
       ),
     ),
     ...getPublishedGuides().map((guide) =>

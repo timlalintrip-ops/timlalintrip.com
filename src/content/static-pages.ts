@@ -15,14 +15,20 @@ export const staticPageSeo = {
   activities: {
     title: "Timlalin Activities & Prices near Agadir",
     description:
-      "Timlalin Dunes activities near Agadir: quad biking, sandboarding, camel rides, buggy, canyon tour, sunset tea and Moroccan dinner. From €10, pay on arrival.",
+      "Timlalin Dunes activities near Agadir: quad, sandboarding, camel, buggy, canyon, sunset tea, dinner and horse riding. From €10; pay on arrival.",
     path: "/activities",
   },
   travelGuide: {
     title: "Timlalin Dunes & Agadir Travel Guide",
     description:
-      "Free travel guides for the Timlalin Dunes near Agadir: how to get there, the best time to visit, quad biking, sandboarding and camel ride tips, itineraries and more.",
+      "Free travel guides for the Timlalin Dunes near Agadir: how to get there, the best time to visit, quad biking, sandboarding and camel ride tips.",
     path: "/travel-guide",
+  },
+  destinations: {
+    title: "Day Trips near Agadir",
+    description:
+      "Book Paradise Valley, Crocoparc or Souss-Massa National Park from Agadir: hotel pickup, guided half days. Enquire to reserve — pay on arrival.",
+    path: "/destinations",
   },
   bookNow: {
     title: "Book Your Timlalin Dunes Adventure",

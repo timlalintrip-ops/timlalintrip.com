@@ -1,5 +1,6 @@
 import type { Variant } from "@/components/ui/ButtonLink";
 import { getPublishedActivities } from "@/content/activities";
+import { getPublishedDestinations } from "@/content/destinations";
 import { siteConfig } from "@/lib/site-config";
 import { bookingLimits, GENERAL_ENQUIRY } from "@/lib/validation";
 import type { ActivityOption } from "./BookingForm";
@@ -8,6 +9,10 @@ import { BookingDialog } from "./BookingDialog";
 export function getBookingActivityOptions(): ActivityOption[] {
   return [
     ...getPublishedActivities().map((activity) => ({ value: activity.slug, label: activity.shortName })),
+    ...getPublishedDestinations().map((destination) => ({
+      value: destination.slug,
+      label: destination.shortName,
+    })),
     { value: GENERAL_ENQUIRY, label: "Not sure yet — help me choose" },
   ];
 }

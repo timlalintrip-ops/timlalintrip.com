@@ -1,4 +1,5 @@
 import { getPublishedActivities } from "@/content/activities";
+import { getPublishedDestinations } from "@/content/destinations";
 
 export const GENERAL_ENQUIRY = "not-sure";
 
@@ -50,7 +51,11 @@ export function isValidEmail(value: string): boolean {
 }
 
 export function isValidActivityOption(value: string): boolean {
-  return value === GENERAL_ENQUIRY || getPublishedActivities().some((activity) => activity.slug === value);
+  return (
+    value === GENERAL_ENQUIRY ||
+    getPublishedActivities().some((activity) => activity.slug === value) ||
+    getPublishedDestinations().some((destination) => destination.slug === value)
+  );
 }
 
 function readString(formData: FormData, key: string): string {

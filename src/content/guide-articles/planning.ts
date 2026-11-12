@@ -319,12 +319,12 @@ export const planningGuides: Guide[] = [
     title: "Best Things to Do near Agadir Beyond the Beach",
     metaTitle: "Best Things to Do near Agadir: Dunes & More",
     metaDescription:
-      "Looking for things to do near Agadir? From quad biking and sandboarding in the Timlalin Dunes to Taghazout, Paradise Valley and the Agadir Oufella kasbah.",
+      "Things to do near Agadir: Timlalin Dunes, Paradise Valley, Crocoparc, Souss-Massa National Park, horse riding, Taghazout and the Agadir Oufella kasbah.",
     category: "planning",
     excerpt:
-      "From dune adventures to surf villages and mountain valleys — the best experiences within easy reach of Agadir.",
+      "From dune adventures to Paradise Valley, Crocoparc, wildlife parks and surf villages — the best experiences within easy reach of Agadir.",
     intro:
-      "Agadir is famous for its long sandy beach and year-round sunshine, but some of the region's most memorable experiences lie just outside the city. Within an hour's drive you can ride quads across golden dunes, watch surfers in Taghazout, swim in mountain pools or look out over the bay from a hilltop kasbah. Here are our favourite ideas.",
+      "Agadir is famous for its long sandy beach and year-round sunshine, but some of the region's most memorable experiences lie just outside the city. Within an hour's drive you can ride quads across golden dunes, swim in Paradise Valley, visit Crocoparc, watch wildlife in Souss-Massa, ride a horse by the Souss river or look out over the bay from a hilltop kasbah. Here are our favourite ideas.",
     sections: [
       {
         heading: "Ride across the Timlalin Dunes",
@@ -360,7 +360,25 @@ export const planningGuides: Guide[] = [
       {
         heading: "Swim in Paradise Valley",
         paragraphs: [
-          "In the foothills of the High Atlas, inland from Aourir, Paradise Valley is a palm-lined gorge with natural rock pools. It is a popular half-day trip, especially in warm weather, and offers a green contrast to the coast. Go early to avoid the busiest hours.",
+          "In the foothills of the High Atlas, inland from Aourir, Paradise Valley is a palm-lined gorge with natural rock pools. Read our [Paradise Valley page](/destinations/paradise-valley) for routes, timing and how to get there.",
+        ],
+      },
+      {
+        heading: "Visit Crocoparc Agadir",
+        paragraphs: [
+          "Crocoparc is a family favourite: Nile crocodiles in secure enclosures, botanical gardens and flat paths. See the [Crocoparc page](/destinations/crocoparc) for what to expect.",
+        ],
+      },
+      {
+        heading: "Wildlife in Souss-Massa National Park",
+        paragraphs: [
+          "About forty minutes south of Agadir, [Souss-Massa National Park](/destinations/souss-massa-national-park) protects estuary birds and rare antelopes. It pairs well with our [Tamri and northern bald ibis](/travel-guide/tamri-and-the-northern-bald-ibis) guide for the coast further north.",
+        ],
+      },
+      {
+        heading: "Horse riding near Agadir",
+        paragraphs: [
+          "A [guided horse ride](/activities/horse-riding-agadir) through eucalyptus woodland toward the Souss river is a calm half-day from Agadir or Taghazout — a gentle alternative to motorised dune activities.",
         ],
       },
       {
@@ -390,12 +408,13 @@ export const planningGuides: Guide[] = [
       {
         question: "What can I do near Agadir in one day?",
         answer:
-          "A popular day combines quad biking or sandboarding at Timlalin in the morning, a stop in Taghazout for lunch, and a camel ride with sunset tea in the late afternoon.",
+          "A popular day combines quad biking or sandboarding at Timlalin in the morning, a stop in Taghazout for lunch, and a camel ride with sunset tea in the late afternoon. Paradise Valley, Crocoparc or Souss-Massa also work as half-day outings.",
       },
     ],
     heroImage: media.quadDuneTop,
     publishedAt: "2026-10-12",
-    relatedActivitySlugs: ["quad-biking-timlalin", "camel-ride", "sunset-tea", "canyon-tour"],
+    updatedAt: "2026-11-07",
+    relatedActivitySlugs: ["quad-biking-timlalin", "camel-ride", "horse-riding-agadir", "sunset-tea"],
     relatedGuideSlugs: ["timlalin-dunes-day-itinerary", "how-to-get-to-timlalin-dunes-from-agadir"],
     published: true,
   },

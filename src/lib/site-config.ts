@@ -100,6 +100,7 @@ export type NavItem = {
 export const primaryNavigation: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Activities", href: "/activities" },
+  { label: "Destinations", href: "/destinations" },
   { label: "About Us", href: "/about-us" },
   { label: "Travel Guide", href: "/travel-guide" },
   { label: "Contact", href: "/contact" },
@@ -108,6 +109,7 @@ export const primaryNavigation: NavItem[] = [
 export const footerNavigation: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Activities", href: "/activities" },
+  { label: "Destinations", href: "/destinations" },
   { label: "Gallery", href: "/gallery" },
   { label: "About Us", href: "/about-us" },
   { label: "Travel Guide", href: "/travel-guide" },
@@ -123,8 +125,9 @@ export const legalNavigation: NavItem[] = [
 export const planningNavigation: NavItem[] = [
   { label: "From Agadir", href: "/travel-guide/how-to-get-to-timlalin-dunes-from-agadir" },
   { label: "Sample itineraries", href: "/travel-guide/timlalin-dunes-day-itinerary" },
-  { label: "Choosing an activity", href: "/travel-guide/choosing-a-desert-activity" },
-  { label: "Best time to visit", href: "/travel-guide/best-time-to-visit-timlalin-dunes" },
+  { label: "Paradise Valley", href: "/destinations/paradise-valley" },
+  { label: "Crocoparc", href: "/destinations/crocoparc" },
+  { label: "Souss-Massa Park", href: "/destinations/souss-massa-national-park" },
   { label: "Dune photos", href: "/gallery" },
 ];
 
