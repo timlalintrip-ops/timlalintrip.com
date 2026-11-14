@@ -88,20 +88,36 @@ export default function ActivitiesPage() {
             <li className="border-t border-charcoal/20 pt-6">
               <h3 className="text-title font-semibold">Starting prices</h3>
               <p className="mt-3 leading-relaxed text-muted">
-                Confirmed starting prices, paid on arrival.
+                Clear Timlalin trip prices, paid on arrival — no deposit to reserve.
                 {unpriced.length > 0
                   ? ` ${joinEnglishList(unpriced.map((activity) => activity.shortName))} ${unpriced.length === 1 ? "is" : "are"} quoted when you enquire.`
                   : ""}
               </p>
               {priced.length > 0 && (
-                <ul className="mt-4 space-y-1 text-sm font-medium text-charcoal">
+                <ul className="mt-5 space-y-3">
                   {priced.map((activity) => (
-                    <li key={activity.slug}>
-                      {activity.shortName}: {activity.practical?.price}
+                    <li key={activity.slug} className="flex items-baseline justify-between gap-4 border-b border-sand-line pb-3">
+                      <Link
+                        href={getActivityPath(activity)}
+                        className="font-semibold text-charcoal underline-offset-4 hover:text-orange-deep hover:underline"
+                      >
+                        {activity.shortName}
+                      </Link>
+                      <span className="shrink-0 font-display text-xl font-semibold text-orange-deep">
+                        {activity.practical?.price}
+                      </span>
                     </li>
                   ))}
                 </ul>
               )}
+              <p className="mt-5">
+                <Link
+                  href="/travel-guide/timlalin-trip-prices"
+                  className="font-semibold text-orange-deep underline underline-offset-4 hover:text-charcoal"
+                >
+                  Full Timlalin trip price guide
+                </Link>
+              </p>
             </li>
             <li className="border-t border-charcoal/20 pt-6">
               <h3 className="text-title font-semibold">Shape the day</h3>

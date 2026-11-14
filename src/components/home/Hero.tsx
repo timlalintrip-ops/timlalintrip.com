@@ -9,7 +9,8 @@ export function Hero() {
     slug: activity.slug,
     name: activity.shortName,
     href: getActivityPath(activity),
-    facts: [activity.practical?.duration, activity.practical?.price].filter((fact): fact is string => Boolean(fact)),
+    price: activity.practical?.price,
+    duration: activity.practical?.duration,
     image: activity.heroImage,
     action: (
       <BookActivityButton

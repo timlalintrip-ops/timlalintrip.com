@@ -6,22 +6,22 @@ import type { PageMetadataInput } from "@/lib/seo";
  */
 export const staticPageSeo = {
   home: {
-    title: "TimlalinTrip | Timlalin Dunes Adventures near Agadir",
+    title: "TimlalinTrip | Timlalin Agadir Dunes near Tamri",
     absoluteTitle: true,
     description:
-      "Sandboarding, quad biking, buggy and camel rides, sunset tea and dinner in the Timlalin Dunes near Tamri, north of Agadir. Also written Timlaline.",
+      "Timlalin Agadir (also Timlaline): dunes near Tamri with quad from €25, sandboarding from €10, canyon and camel. Book a Timlalin trip — pay on arrival.",
     path: "/",
   },
   activities: {
-    title: "Timlalin Activities & Prices near Agadir",
+    title: "Timlalin Agadir Activities & Prices",
     description:
-      "Timlalin Dunes activities near Agadir: quad, sandboarding, camel, buggy, canyon, sunset tea, dinner and horse riding. From €10; pay on arrival.",
+      "Timlalin Agadir activities near Tamri: quad from €25, sandboarding from €10, camel, buggy, Timlalin Canyon and sunset tea. Enquire for packages.",
     path: "/activities",
   },
   travelGuide: {
-    title: "Timlalin Dunes & Agadir Travel Guide",
+    title: "Timlalin & Timlaline Travel Guide",
     description:
-      "Free travel guides for the Timlalin Dunes near Agadir: how to get there, the best time to visit, quad biking, sandboarding and camel ride tips.",
+      "Guides to Timlalin Agadir and Timlaline Tamri: trip price, packages, tickets, canyon, quad, sandboarding, desert, photos and Imsouane day trips.",
     path: "/travel-guide",
   },
   destinations: {
@@ -51,7 +51,7 @@ export const staticPageSeo = {
   gallery: {
     title: "Timlalin Dunes Photos near Agadir",
     description:
-      "Photos of the Timlalin Dunes near Tamri, north of Agadir: sandboarding, quad biking, camel rides, the canyon, buggy tours and Atlantic sunsets.",
+      "Timlalin dunes photos near Tamri and Agadir: sandboarding, quad, camel, Timlalin Canyon, buggy rides and Atlantic sunsets from real TimlalinTrip days.",
     path: "/gallery",
   },
 } satisfies Record<string, PageMetadataInput>;

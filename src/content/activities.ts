@@ -76,9 +76,9 @@ const activities: Activity[] = [
     shortName: "Sandboarding",
     summary:
       "Slide down giant golden dunes above the Atlantic — boards provided on site, perfect for beginners and families.",
-    metaTitle: "Sandboarding at Timlalin near Agadir – €10",
+    metaTitle: "Sandboarding Timlalin Agadir – From €10",
     metaDescription:
-      "Sandboarding on the giant Timlalin Dunes, 60 km north of Agadir near Tamri. Boards provided, beginner-friendly, from €10 per person. Pay on arrival.",
+      "Sandboarding Timlalin Agadir on the Timlaline dunes near Tamri. Boards provided, beginner-friendly, from €10 per person. Pay on arrival — enquire today.",
     intro:
       "A sandboarding session at Timlalin is a bookable activity on the coastal dunes near Tamri: a local guide, a board provided on site, and a start price of €10 per person, paid on arrival.",
     overview: [
@@ -139,15 +139,15 @@ const activities: Activity[] = [
     shortName: "Quad Biking",
     summary:
       "A one-hour guided quad ride across towering golden dunes with panoramic Atlantic views — no experience needed.",
-    metaTitle: "Quad Biking Timlalin near Agadir – 1h, €25",
+    metaTitle: "Quad Timlalin Agadir – Timlaline from €25",
     metaDescription:
-      "Guided 1-hour quad biking (ATV) tour across the Timlalin Dunes near Agadir, with Atlantic Ocean views. No experience needed, from €25. Pay on arrival.",
+      "Quad Timlalin Agadir / quad Timlaline: guided 1-hour ATV ride on the dunes near Tamri. No experience needed, from €25. Pay on arrival — book by enquiry.",
     intro:
-      "Book a one-hour guided quad ride across the Timlalin Dunes: a briefing before you set off, a local guide with the group, Atlantic viewpoints, from €25 per person, paid on arrival. No previous experience is required.",
+      "Book quad Timlalin Agadir — a one-hour guided Timlaline ATV ride: briefing, local guide, Atlantic viewpoints, from €25 per person, paid on arrival. No previous experience required.",
     overview: [
-      "On a quad bike (ATV) you cover far more of the Timlalin landscape than on foot: wide sandy plains, rolling dune ridges and lookout points where the dunes meet the ocean, near Tamri about 60 km north of Agadir. The guided ride lasts about one hour and starts from €25 per person.",
+      "On a quad bike (ATV) you cover far more of the Timlalin / Timlaline landscape than on foot: sandy plains, dune ridges and lookouts where the dunes meet the ocean near Tamri, about 60 km north of Agadir. The guided ride lasts about one hour and starts from €25 per person.",
       "Your local guide gives a full briefing before departure and rides with the group, adapting the pace to beginners and more confident riders. How sand feels under the wheels, what to wear and how the hour is structured are in the [first-timer quad guide](/travel-guide/quad-biking-near-agadir).",
-      "Quad biking pairs well with sandboarding or a canyon tour for a fuller day, and the evening can finish with mint tea on the dunes at sunset.",
+      "Quad Timlalin pairs well with [sandboarding](/activities/sandboarding-timlalin) or a [Timlalin Canyon](/activities/canyon-tour) tour, and the evening can finish with mint tea on the dunes at sunset.",
     ],
     expectations: [
       {
@@ -311,15 +311,15 @@ const activities: Activity[] = [
     shortName: "Canyon Tour",
     summary:
       "A guided 35–50 minute walk through dramatic rock formations and hidden canyon paths near Tamri.",
-    metaTitle: "Timlalin Canyon Tour near Agadir – From €10",
+    metaTitle: "Timlalin Canyon Agadir Tour – From €10",
     metaDescription:
-      "Guided canyon tour at Timlalin near Tamri, north of Agadir: rock formations, hidden paths and bald ibis country. 35–50 min, from €10. Pay on arrival.",
+      "Timlalin Canyon Agadir (Tamri canyon): guided 35–50 min walk through rock formations near the Timlaline dunes. From €10. Pay on arrival — enquire to book.",
     intro:
-      "The Timlalin area is not only sand. A short guided walk takes you into a canyon of dramatic rock formations and hidden pathways — one of the most scenic and surprising experiences on the coast north of Agadir.",
+      "Timlalin Canyon Agadir is more than sand. A short guided walk near Tamri takes you into rock formations and hidden pathways — one of the most scenic surprises on the Timlaline coast north of Agadir.",
     overview: [
-      "Where the dunes are soft and always moving, the canyon is all about stone: layered rock walls, narrow passages and textures shaped by water and wind over thousands of years. The tour lasts around 35 to 50 minutes and shows a side of the Tamri coast that most visitors drive straight past.",
+      "Where the dunes are soft and always moving, Timlalin Canyon is all about stone: layered rock walls, narrow passages and textures shaped by water and wind. The Tamri canyon tour lasts around 35 to 50 minutes and shows a side of the coast most visitors drive straight past.",
       "The Tamri area is known as one of the last wild habitats of the northern bald ibis, one of the world's rarest birds. Nature lovers and photographers especially enjoy this tour — keep your camera ready and respect the wildlife you may encounter.",
-      "The canyon tour combines naturally with quad biking or a buggy ride, giving you both the golden dunes and the rocky canyon in a single trip from Agadir, Taghazout or Imsouane.",
+      "Timlalin Canyon Agadir combines naturally with [quad Timlalin](/activities/quad-biking-timlalin) or a [buggy](/activities/buggy-adventure) ride — dunes and rocky canyon in one trip from Agadir, Taghazout or Imsouane.",
     ],
     expectations: [
       {
@@ -348,9 +348,14 @@ const activities: Activity[] = [
     },
     faqs: [
       {
-        question: "How much does the Timlalin canyon tour cost?",
+        question: "How much does the Timlalin Canyon Agadir tour cost?",
         answer:
-          "The guided canyon tour starts from €10 per person and lasts around 35 to 50 minutes. You pay on arrival — no advance payment is required.",
+          "The guided Timlalin Canyon / Tamri canyon tour starts from €10 per person and lasts around 35 to 50 minutes. You pay on arrival — no advance payment is required.",
+      },
+      {
+        question: "Is Timlalin Canyon the same as Tamri canyon?",
+        answer:
+          "Yes — visitors use both names for the sandstone canyon walk near the Timlalin (Timlaline) dunes by Tamri, north of Agadir.",
       },
       {
         question: "Is the canyon tour difficult?",

@@ -11,7 +11,8 @@ export type HeroSlide = {
   slug: string;
   name: string;
   href: string;
-  facts: string[];
+  price?: string;
+  duration?: string;
   image: MediaAsset;
   /** Server-rendered booking button for this activity. */
   action: ReactNode;
@@ -119,7 +120,12 @@ export function HeroSlideshow({ slides, labelledBy, children }: HeroSlideshowPro
                   {slide.name}
                 </Link>
               </p>
-              {slide.facts.length > 0 && <p className="mt-1.5 text-sm text-white/75">{slide.facts.join(" · ")}</p>}
+              {slide.price ? (
+                <p className="mt-2 font-display text-xl font-semibold text-orange sm:text-2xl">{slide.price}</p>
+              ) : (
+                <p className="mt-2 text-sm font-semibold text-orange">Price on enquiry</p>
+              )}
+              {slide.duration && <p className="mt-1 text-sm text-white/75">{slide.duration}</p>}
             </div>
             <div className="flex flex-wrap items-center gap-3">
               {slides.map((item, index) => (

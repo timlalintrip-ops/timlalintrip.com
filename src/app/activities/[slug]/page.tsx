@@ -5,6 +5,8 @@ import { ActivityCard } from "@/components/activities/ActivityCard";
 import { PracticalDetails } from "@/components/activities/PracticalDetails";
 import { BookActivityButton } from "@/components/booking/BookActivityButton";
 import { BookingCta } from "@/components/booking/BookingCta";
+import { StickyBookingCard } from "@/components/booking/StickyBookingCard";
+import { StickyMobileBookBar } from "@/components/booking/StickyMobileBookBar";
 import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/ButtonLink";
@@ -113,6 +115,19 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         breadcrumbs={breadcrumbs}
         image={activity.heroImage}
       >
+        {activity.practical?.price ? (
+          <p className="mb-5 font-display text-3xl font-semibold tracking-tight text-orange sm:text-4xl">
+            {activity.practical.price}
+            <span className="mt-1 block font-sans text-sm font-medium tracking-normal text-white/70">
+              Pay on arrival · no deposit required
+            </span>
+          </p>
+        ) : (
+          <p className="mb-5 text-base font-semibold text-orange">
+            Price confirmed when you enquire
+            <span className="mt-1 block font-medium text-white/70">Pay on arrival · no deposit required</span>
+          </p>
+        )}
         <div className="flex flex-col gap-3 sm:flex-row">
           <BookActivityButton
             label="Book this activity"
@@ -126,9 +141,9 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         </div>
       </PageHero>
 
-      <section aria-labelledby="overview-title" className="py-20 sm:py-28">
-        <div className="container-site grid gap-14 lg:grid-cols-[1.5fr_1fr] lg:gap-20">
-          <div>
+      <div className="container-site grid gap-14 py-16 sm:py-20 lg:grid-cols-[minmax(0,1.5fr)_minmax(18rem,22rem)] lg:gap-16 lg:py-24">
+        <div className="min-w-0">
+          <section aria-labelledby="overview-title">
             <p className="eyebrow mb-4 text-orange-deep">Overview</p>
             <h2 id="overview-title" className="text-headline font-semibold">
               About the experience
@@ -140,9 +155,97 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
                 </p>
               ))}
             </div>
-          </div>
-          <PracticalDetails
-            practical={activity.practical}
+          </section>
+
+          <section aria-labelledby="expect-title" className="mt-16 border-t border-sand-line pt-16 sm:mt-20 sm:pt-20">
+            <p className="eyebrow mb-4 text-orange-deep">What to expect</p>
+            <h2 id="expect-title" className="text-headline max-w-2xl font-semibold">
+              What the experience feels like
+            </h2>
+            <ul className="mt-10 grid gap-10 sm:grid-cols-2 xl:grid-cols-3">
+              {activity.expectations.map((item, index) => (
+                <li key={item.title} className="border-t border-charcoal/20 pt-6">
+                  <span aria-hidden="true" className="font-display text-sm font-semibold text-orange-deep">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h3 className="mt-3 text-title font-semibold">{item.title}</h3>
+                  <p className="mt-3 leading-relaxed text-muted">{item.text}</p>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          {extraPhotos.length > 0 && (
+            <section aria-labelledby="photos-title" className="mt-16 border-t border-sand-line pt-16 sm:mt-20 sm:pt-20">
+              <h2 id="photos-title" className="text-headline mb-10 font-semibold">
+                Photos
+              </h2>
+              <ul className={`grid gap-4 ${photoLayout.grid}`}>
+                {extraPhotos.map((image) => (
+                  <li key={image.id} className={`relative overflow-hidden bg-sand-deep ${photoLayout.item}`}>
+                    <SiteImage image={image} sizes={photoLayout.sizes} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {faqs.length > 0 && (
+            <section aria-labelledby="faq-title" className="mt-16 border-t border-sand-line pt-16 sm:mt-20 sm:pt-20">
+              <h2 id="faq-title" className="text-headline mb-10 font-semibold">
+                Frequently asked questions
+              </h2>
+              <div className="border-t border-sand-line">
+                {faqs.map((faq) => (
+                  <details key={faq.question} className="group border-b border-sand-line py-6">
+                    <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold">
+                      {faq.question}
+                      <span
+                        aria-hidden="true"
+                        className="text-2xl text-orange-deep transition-transform group-open:rotate-45"
+                      >
+                        +
+                      </span>
+                    </summary>
+                    <p className="mt-4 leading-relaxed text-muted [&_a]:font-semibold [&_a]:text-orange-deep [&_a]:underline [&_a]:underline-offset-4">
+                      <RichText text={faq.answer} />
+                    </p>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <PracticalDetails practical={activity.practical} hidePrice />
+
+          {guides.length > 0 && (
+            <section aria-labelledby="guides-title" className="mt-16 border-t border-sand-line pt-16">
+              <h2
+                id="guides-title"
+                className="font-sans text-xs font-semibold tracking-[0.2em] text-orange-deep uppercase"
+              >
+                Plan your visit
+              </h2>
+              <ul className="mt-6 flex flex-col gap-4">
+                {guides.map((guide) => (
+                  <li key={guide.slug}>
+                    <Link
+                      href={getGuidePath(guide)}
+                      className="font-display text-xl font-semibold underline decoration-sand-line decoration-1 underline-offset-8 transition-colors hover:decoration-orange"
+                    >
+                      {guide.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+
+        <div className="relative hidden lg:block">
+          <StickyBookingCard
+            title={activity.shortName}
+            price={activity.practical?.price}
             action={
               <BookActivityButton
                 label="Book now"
@@ -154,97 +257,13 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
             }
           />
         </div>
-      </section>
-
-      <section aria-labelledby="expect-title" className="bg-sand-deep py-20 sm:py-28">
-        <div className="container-site">
-          <p className="eyebrow mb-4 text-orange-deep">What to expect</p>
-          <h2 id="expect-title" className="text-headline max-w-2xl font-semibold">
-            What the experience feels like
-          </h2>
-          <ul className="mt-14 grid gap-10 md:grid-cols-3">
-            {activity.expectations.map((item, index) => (
-              <li key={item.title} className="border-t border-charcoal/20 pt-6">
-                <span aria-hidden="true" className="font-display text-sm font-semibold text-orange-deep">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-3 text-title font-semibold">{item.title}</h3>
-                <p className="mt-3 leading-relaxed text-muted">{item.text}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      {extraPhotos.length > 0 && (
-        <section aria-labelledby="photos-title" className="py-20 sm:py-28">
-          <div className="container-site">
-            <h2 id="photos-title" className="text-headline mb-12 font-semibold">
-              Photos
-            </h2>
-            <ul className={`grid gap-4 ${photoLayout.grid}`}>
-              {extraPhotos.map((image) => (
-                <li key={image.id} className={`relative overflow-hidden bg-sand-deep ${photoLayout.item}`}>
-                  <SiteImage image={image} sizes={photoLayout.sizes} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
+      </div>
 
       <ReviewsSection
         reviews={reviews}
         title={`What guests say about ${activity.shortName.toLowerCase()}`}
         className="border-t border-sand-line"
       />
-
-      {faqs.length > 0 && (
-        <section aria-labelledby="faq-title" className="py-20 sm:py-28">
-          <div className="container-site max-w-4xl">
-            <h2 id="faq-title" className="text-headline mb-10 font-semibold">
-              Frequently asked questions
-            </h2>
-            <div className="border-t border-sand-line">
-              {faqs.map((faq) => (
-                <details key={faq.question} className="group border-b border-sand-line py-6">
-                  <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-semibold">
-                    {faq.question}
-                    <span aria-hidden="true" className="text-2xl text-orange-deep transition-transform group-open:rotate-45">
-                      +
-                    </span>
-                  </summary>
-                  <p className="mt-4 leading-relaxed text-muted [&_a]:font-semibold [&_a]:text-orange-deep [&_a]:underline [&_a]:underline-offset-4">
-                    <RichText text={faq.answer} />
-                  </p>
-                </details>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {guides.length > 0 && (
-        <section aria-labelledby="guides-title" className="border-t border-sand-line py-16">
-          <div className="container-site flex flex-col gap-6 md:flex-row md:items-baseline md:gap-16">
-            <h2 id="guides-title" className="shrink-0 font-sans text-xs font-semibold tracking-[0.2em] text-orange-deep uppercase">
-              Plan your visit
-            </h2>
-            <ul className="flex flex-col gap-4">
-              {guides.map((guide) => (
-                <li key={guide.slug}>
-                  <Link
-                    href={getGuidePath(guide)}
-                    className="font-display text-xl font-semibold underline decoration-sand-line decoration-1 underline-offset-8 transition-colors hover:decoration-orange"
-                  >
-                    {guide.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      )}
 
       {related.length > 0 && (
         <section aria-labelledby="related-title" className="bg-sand-deep py-20 sm:py-28">
@@ -270,10 +289,19 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         </section>
       )}
 
-      <BookingCta
-        title={`Ready for ${activity.shortName.toLowerCase()} at Timlalin?`}
+      <div className="pb-24 lg:pb-0">
+        <BookingCta
+          title={`Ready for ${activity.shortName.toLowerCase()} at Timlalin?`}
+          activitySlug={activity.slug}
+          activityName={activity.shortName}
+        />
+      </div>
+
+      <StickyMobileBookBar
         activitySlug={activity.slug}
         activityName={activity.shortName}
+        price={activity.practical?.price}
+        label="Book now"
       />
     </>
   );

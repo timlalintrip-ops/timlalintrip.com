@@ -17,13 +17,20 @@ export function ActivityCard({
   headingLevel: Heading = "h3",
   sizes = "(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw",
 }: ActivityCardProps) {
-  const facts = [activity.practical?.duration, activity.practical?.price].filter(Boolean);
+  const price = activity.practical?.price;
+  const duration = activity.practical?.duration;
+
   return (
     <article className="group relative flex flex-col has-[a:focus-visible]:outline-2 has-[a:focus-visible]:outline-offset-4 has-[a:focus-visible]:outline-orange has-[a:focus-visible]:outline-solid">
       <div className="relative aspect-[4/5] overflow-hidden bg-sand-deep">
         <div className="absolute inset-0 transition-transform duration-700 ease-out-soft group-hover:scale-[1.03]">
           <SiteImage image={activity.heroImage} sizes={sizes} meaningful={false} />
         </div>
+        {price && (
+          <p className="absolute top-4 left-4 bg-white px-3 py-2 font-display text-lg font-semibold text-charcoal shadow-sm sm:text-xl">
+            {price}
+          </p>
+        )}
       </div>
       <div className="flex flex-1 flex-col border-b border-sand-line pt-5 pb-6">
         {index !== undefined && (
@@ -40,7 +47,14 @@ export function ActivityCard({
           </Link>
         </Heading>
         <p className="mt-3 flex-1 text-[0.9375rem] leading-relaxed text-muted">{activity.summary}</p>
-        {facts.length > 0 && <p className="mt-4 text-sm font-semibold text-charcoal">{facts.join(" · ")}</p>}
+        <div className="mt-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+          {price ? (
+            <p className="font-display text-2xl font-semibold tracking-tight text-orange-deep">{price}</p>
+          ) : (
+            <p className="text-sm font-semibold text-charcoal">Price on enquiry</p>
+          )}
+          {duration && <p className="text-sm text-muted">{duration}</p>}
+        </div>
         <div className="mt-5 flex items-center justify-between gap-4">
           <span
             aria-hidden="true"

@@ -2,6 +2,7 @@ import type { Faq } from "./activities";
 import { activityGuides } from "./guide-articles/activities";
 import { experienceGuides } from "./guide-articles/experiences";
 import { planningGuides } from "./guide-articles/planning";
+import { seoClusterGuides } from "./guide-articles/seo-cluster";
 import type { MediaAsset } from "./media";
 
 /**
@@ -56,7 +57,7 @@ export type Guide = {
   published: boolean;
 };
 
-const guides: Guide[] = [...planningGuides, ...activityGuides, ...experienceGuides];
+const guides: Guide[] = [...planningGuides, ...activityGuides, ...experienceGuides, ...seoClusterGuides];
 
 export function getPublishedGuides(): Guide[] {
   return guides.filter((guide) => guide.published);

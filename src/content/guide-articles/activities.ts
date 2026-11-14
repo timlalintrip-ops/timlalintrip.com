@@ -160,9 +160,9 @@ export const activityGuides: Guide[] = [
   {
     slug: "quad-biking-near-agadir",
     title: "Quad Biking near Agadir: What First-Time Riders Should Know",
-    metaTitle: "Quad Biking near Agadir: First-Timer Guide",
+    metaTitle: "Quad Timlalin Agadir Guide",
     metaDescription:
-      "Planning a quad biking tour near Agadir? What to expect on a one-hour guided quad ride in the Timlalin Dunes, safety, what to wear and prices from €25.",
+      "Quad Timlalin Agadir / quad Timlaline guide: what to expect on a 1-hour ATV ride near Tamri, safety, what to wear and prices from €25. Pay on arrival.",
     category: "activities",
     excerpt:
       "What happens on a guided quad ride, how to stay comfortable and safe, and why the Timlalin Dunes are a great place to start.",
@@ -385,10 +385,10 @@ export const activityGuides: Guide[] = [
   },
   {
     slug: "exploring-the-timlalin-canyon",
-    title: "Exploring the Timlalin Canyon: A Hidden Side of the Coast",
-    metaTitle: "Exploring Timlalin Canyon near Tamri",
+    title: "Timlalin Canyon: Hidden Sandstone Walk near Tamri",
+    metaTitle: "Timlalin Canyon near Agadir",
     metaDescription:
-      "Discover the Timlalin canyon near Tamri: sculpted sandstone walls, narrow passages and a 35–50 minute guided walk from €10. What to expect and what to wear.",
+      "Timlalin Canyon near Tamri and Agadir: sculpted sandstone walls, narrow passages and a 35–50 minute guided walk from €10. What to expect and what to wear.",
     category: "activities",
     excerpt:
       "Sculpted sandstone, narrow passages and soft light — the rocky side of Timlalin that most visitors drive straight past.",
