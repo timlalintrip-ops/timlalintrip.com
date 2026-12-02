@@ -309,9 +309,9 @@ export const activityGuides: Guide[] = [
   {
     slug: "exploring-the-timlalin-canyon",
     title: "Timlalin Canyon: Hidden Sandstone Walk near Tamri",
-    metaTitle: "Timlalin Canyon near Agadir",
+    metaTitle: "Timlalin Canyon Walk: What to Expect",
     metaDescription:
-      "Timlalin Canyon near Tamri and Agadir: sculpted sandstone walls, narrow passages and a 35–50 minute guided walk from €10. What to expect and what to wear.",
+      "What the Timlalin Canyon walk near Tamri is like: sculpted sandstone walls, narrow passages, 35–50 minutes with a guide, what to wear and when to go.",
     category: "activities",
     excerpt:
       "Sculpted sandstone, narrow passages and soft light — the rocky side of Timlalin that most visitors drive straight past.",

@@ -66,9 +66,30 @@ type TripSchemaInput = {
   kind?: "dunes" | "day-trip";
 };
 
-/** Bookable activity or day trip. Prices stay in visible copy; Offer markup is omitted for "from" prices. */
+/**
+ * A confirmed, visible "From €25 per person" price becomes an Offer with a
+ * minimum price. Anything else (no price, "on request") emits no Offer.
+ */
+export function fromPriceOffer(price: string | undefined, url: string): JsonLdObject | undefined {
+  const match = price?.match(/^From €(\d+(?:\.\d+)?) per person$/);
+  if (!match) return undefined;
+  return {
+    "@type": "Offer",
+    url,
+    priceCurrency: "EUR",
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      minPrice: Number(match[1]),
+      priceCurrency: "EUR",
+      unitText: "per person",
+    },
+  };
+}
+
+/** Bookable activity or day trip. */
 export function touristTripSchema(trip: Activity | TripSchemaInput, path: string): JsonLdObject {
   const isDunesActivity = trip.kind !== "day-trip";
+  const offer = "practical" in trip ? fromPriceOffer(trip.practical?.price, absoluteUrl(path)) : undefined;
   return {
     "@type": "TouristTrip",
     name: trip.name,
@@ -77,6 +98,7 @@ export function touristTripSchema(trip: Activity | TripSchemaInput, path: string
     ...(trip.heroImage.src ? { image: [absoluteUrl(trip.heroImage.src)] } : {}),
     provider: { "@id": organizationId },
     ...(isDunesActivity ? { itinerary: { "@id": attractionId } } : {}),
+    ...(offer ? { offers: offer } : {}),
   };
 }
 

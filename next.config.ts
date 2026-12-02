@@ -37,6 +37,18 @@ const securityHeaders = [
   { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
 ];
 
+/** Removed guide slug → page that now holds its content. */
+const mergedGuides: Record<string, string> = {
+  "quad-biking-near-agadir": "/activities/quad-biking-timlalin",
+  "timlalin-quad-biking-tickets": "/activities/quad-biking-timlalin",
+  "sandboarding-at-timlalin-dunes": "/activities/sandboarding-timlalin",
+  "half-day-vs-full-day-timlalin": "/travel-guide/timlalin-dunes-day-itinerary",
+  "visiting-tamri-near-timlalin": "/travel-guide/tamri-and-the-northern-bald-ibis",
+  "timlalin-from-imsouane": "/travel-guide/timlalin-dunes-from-taghazout-and-imsouane",
+  "timlalin-desert-experience": "/travel-guide/timlalin-dunes-vs-sahara-desert",
+  "where-are-the-timlalin-dunes": "/travel-guide/what-is-timlalin-morocco",
+};
+
 const nextConfig: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
@@ -48,20 +60,13 @@ const nextConfig: NextConfig = {
     // scoped `remotePatterns` here if images are ever served from a CDN.
     localPatterns: [{ pathname: "/images/**" }, { pathname: "/logo/**" }],
   },
-  // Guides merged into the quad activity page keep their links and rankings.
+  // Thin guides merged into stronger pages keep their links and rankings.
   async redirects() {
-    return [
-      {
-        source: "/travel-guide/quad-biking-near-agadir",
-        destination: "/activities/quad-biking-timlalin",
-        permanent: true,
-      },
-      {
-        source: "/travel-guide/timlalin-quad-biking-tickets",
-        destination: "/activities/quad-biking-timlalin",
-        permanent: true,
-      },
-    ];
+    return Object.entries(mergedGuides).map(([slug, destination]) => ({
+      source: `/travel-guide/${slug}`,
+      destination,
+      permanent: true,
+    }));
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

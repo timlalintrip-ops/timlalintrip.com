@@ -163,13 +163,20 @@ describe("structured data", () => {
     expect(stripRichText("See [from Agadir](/path).")).toBe("See from Agadir.");
   });
 
-  it("describes activities as trips without invented offers or ratings", () => {
-    const activity = activities[0];
+  it("describes activities as trips with only their confirmed from-price, and no ratings", () => {
+    const activity = activities.find((candidate) => candidate.slug === "quad-biking-timlalin")!;
     const trip = touristTripSchema(activity, getActivityPath(activity));
     expect(trip["@type"]).toBe("TouristTrip");
     expect(trip.itinerary).toEqual({ "@id": `${siteConfig.url}/#timlalin-dunes` });
     expect(trip.about).toBeUndefined();
-    expect(trip.offers).toBeUndefined();
+    expect(trip.offers).toMatchObject({
+      "@type": "Offer",
+      priceCurrency: "EUR",
+      priceSpecification: { minPrice: 25, priceCurrency: "EUR" },
+    });
+    for (const candidate of activities.filter((item) => !item.practical?.price?.startsWith("From €"))) {
+      expect(touristTripSchema(candidate, getActivityPath(candidate)).offers, candidate.slug).toBeUndefined();
+    }
     expect(trip.aggregateRating).toBeUndefined();
     expect(trip.review).toBeUndefined();
     expect(organizationSchema().address).toBeUndefined();

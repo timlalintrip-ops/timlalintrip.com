@@ -96,7 +96,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "Half-day versus full-day packages",
         paragraphs: [
-          "A half day often covers one motorised activity plus tea or a short walk. A full day can add the [canyon](/activities/canyon-tour), a [camel ride](/activities/camel-ride) and [sunset tea](/activities/sunset-tea). See [half day vs full day at Timlalin](/travel-guide/half-day-vs-full-day-timlalin) for timing.",
+          "A half day often covers one motorised activity plus tea or a short walk. A full day can add the [canyon](/activities/canyon-tour), a [camel ride](/activities/camel-ride) and [sunset tea](/activities/sunset-tea). See [half-day and full-day itineraries](/travel-guide/timlalin-dunes-day-itinerary) for timing.",
         ],
       },
       {
@@ -127,7 +127,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.sunsetDuneCampfire,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride", "sunset-tea"],
-    relatedGuideSlugs: ["timlalin-trip-prices", "quad-and-sandboarding-timlalin", "half-day-vs-full-day-timlalin"],
+    relatedGuideSlugs: ["timlalin-trip-prices", "quad-and-sandboarding-timlalin", "timlalin-dunes-day-itinerary"],
     published: true,
   },
   {
@@ -181,11 +181,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.quadOceanView,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "sunset-tea"],
-    relatedGuideSlugs: [
-      "how-to-get-to-timlalin-dunes-from-agadir",
-      "timlalin-dunes-day-itinerary",
-      "timlalin-trip-packages",
-    ],
+    relatedGuideSlugs: ["how-to-get-to-timlalin-dunes-from-agadir", "timlalin-dunes-day-itinerary", "timlalin-trip-packages"],
     published: true,
   },
   {
@@ -243,11 +239,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.activitiesHero,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride"],
-    relatedGuideSlugs: [
-      "how-to-get-to-timlalin-dunes-from-agadir",
-      "timlalin-dunes-tour-from-agadir",
-      "where-are-the-timlalin-dunes",
-    ],
+    relatedGuideSlugs: ["how-to-get-to-timlalin-dunes-from-agadir", "timlalin-dunes-tour-from-agadir", "what-is-timlalin-morocco"],
     published: true,
   },
   {
@@ -265,7 +257,12 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "Location in one sentence",
         paragraphs: [
-          "Timlalin sits beside the N1 between Taghazout and Imsouane, roughly 60 km north of Agadir, with sand hills that look out over the ocean. Details: [where are the Timlalin Dunes](/travel-guide/where-are-the-timlalin-dunes).",
+          "Timlalin sits beside the N1 between Taghazout and Imsouane, roughly 60 km north of Agadir, with sand hills that look out over the ocean. Directions: [how to get there from Agadir](/travel-guide/how-to-get-to-timlalin-dunes-from-agadir).",
+        ],
+        list: [
+          "From Agadir: about 60 km / 50–60 minutes",
+          "From Taghazout: about 35 km / 30–40 minutes",
+          "From Imsouane: about 20 km / 20–30 minutes",
         ],
         image: media.quadDuneTop,
       },
@@ -306,11 +303,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.sandboardingClimb,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "canyon-tour"],
-    relatedGuideSlugs: [
-      "where-are-the-timlalin-dunes",
-      "timlalin-dunes-vs-sahara-desert",
-      "timlalin-desert-experience",
-    ],
+    relatedGuideSlugs: ["how-to-get-to-timlalin-dunes-from-agadir", "timlalin-dunes-vs-sahara-desert", "tamri-and-the-northern-bald-ibis"],
     published: true,
   },
   {
@@ -421,11 +414,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.sunsetTea,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["sandboarding-timlalin", "camel-ride", "sunset-tea"],
-    relatedGuideSlugs: [
-      "things-to-do-near-agadir",
-      "timlalin-dunes-tour-from-agadir",
-      "timlalin-dunes-with-kids",
-    ],
+    relatedGuideSlugs: ["things-to-do-near-agadir", "timlalin-dunes-tour-from-agadir", "timlalin-dunes-with-kids"],
     published: true,
   },
   {
@@ -486,11 +475,7 @@ export const seoClusterGuides: Guide[] = [
       "camel-ride",
       "canyon-tour",
     ],
-    relatedGuideSlugs: [
-      "choosing-a-desert-activity",
-      "timlalin-trip-packages",
-      "quad-or-buggy-timlalin",
-    ],
+    relatedGuideSlugs: ["choosing-a-desert-activity", "timlalin-trip-packages", "quad-or-buggy-timlalin"],
     published: true,
   },
   {
@@ -543,80 +528,20 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.sandboardingBoard,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["sandboarding-timlalin", "canyon-tour", "camel-ride"],
-    relatedGuideSlugs: [
-      "exploring-the-timlalin-canyon",
-      "what-to-pack-timlalin-dunes",
-      "staying-safe-on-the-dunes",
-    ],
-    published: true,
-  },
-  {
-    slug: "timlalin-from-imsouane",
-    title: "Timlalin Imsouane: Closest Surf Base to the Dunes",
-    metaTitle: "Timlalin Imsouane Day Trip",
-    metaDescription:
-      "Timlalin Imsouane day trip: about 20 km south on the N1. Fit the dunes after surfing, arrange pickup and choose short activities for a rest day.",
-    category: "planning",
-    excerpt:
-      "Timlalin Imsouane — the shortest hop from surf town to coastal dunes.",
-    intro:
-      "Timlalin Imsouane is an easy pairing: Imsouane is the nearest popular surf village to the dunes. The drive south on the N1 towards Tamri is short enough to fit sandboarding or a camel ride around a morning in the water.",
-    sections: [
-      {
-        heading: "Distance and drive",
-        paragraphs: [
-          "Plan roughly 20 km south from Imsouane to the Timlalin area — often around 20–30 minutes depending on traffic. Taghazout guests have a longer hop north; details for both towns are in [Timlalin from Taghazout and Imsouane](/travel-guide/timlalin-dunes-from-taghazout-and-imsouane).",
-        ],
-      },
-      {
-        heading: "Best activities after surfing",
-        list: [
-          "Camel ride — easy on tired shoulders",
-          "Quad or buggy — fun without paddling muscles",
-          "Sunset tea — perfect after a late surf",
-        ],
-        image: media.camelTowardsDunes,
-      },
-      {
-        heading: "Pickup from surf camps",
-        paragraphs: [
-          "Mention your camp or guesthouse when you [enquire](/book-now). Pickup from Imsouane can be arranged so you do not need to organise a separate taxi.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How far is Timlalin from Imsouane?",
-        answer:
-          "About 20 km south on the N1 — typically a 20 to 30 minute drive.",
-      },
-      {
-        question: "Can I visit Timlalin and surf the same day from Imsouane?",
-        answer:
-          "Yes. Many surfers do a morning session then a short afternoon activity on the dunes.",
-      },
-    ],
-    heroImage: media.camelRider,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["camel-ride", "quad-biking-timlalin", "sunset-tea"],
-    relatedGuideSlugs: [
-      "timlalin-dunes-from-taghazout-and-imsouane",
-      "timlalin-dunes-tour-from-agadir",
-      "watching-the-sunset-at-timlalin-dunes",
-    ],
+    relatedGuideSlugs: ["exploring-the-timlalin-canyon", "what-to-pack-timlalin-dunes", "staying-safe-on-the-dunes"],
     published: true,
   },
   {
     slug: "quad-and-sandboarding-timlalin",
-    title: "Timlalin Dunes Quad Sandboarding: Classic Combo",
-    metaTitle: "Timlalin Dunes Quad Sandboarding",
+    title: "Quad Biking and Sandboarding at Timlalin: The Classic Combo",
+    metaTitle: "Quad & Sandboarding Combo at Timlalin",
     metaDescription:
-      "Timlalin dunes quad sandboarding combo near Agadir: how it works, starting prices from €25 and €10, best order of activities and how to book together.",
+      "Quad biking and sandboarding at the Timlalin Dunes in one outing near Agadir: how the combo works, from €25 and €10, the best order and how to book both.",
     category: "activities",
     excerpt:
       "Timlalin dunes quad sandboarding — ride the tracks, then slide the slopes in one outing.",
     intro:
-      "Timlalin dunes quad sandboarding is a classic combo: quads cover distance across the coastal dunes; sandboarding uses the steep faces you have just explored. Book them as one outing so timing stays clean.",
+      "Quad biking and sandboarding are the classic Timlalin combo: quads cover distance across the coastal dunes; sandboarding uses the steep faces you have just explored. Book them as one outing so timing stays clean.",
     sections: [
       {
         heading: "Suggested order",
@@ -656,11 +581,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.quadBiking,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "buggy-adventure"],
-    relatedGuideSlugs: [
-      "timlalin-trip-packages",
-      "quad-or-buggy-timlalin",
-      "sandboarding-for-beginners",
-    ],
+    relatedGuideSlugs: ["timlalin-trip-packages", "quad-or-buggy-timlalin", "sandboarding-for-beginners"],
     published: true,
   },
   {
@@ -710,126 +631,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.moroccanDinner,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "sunset-tea"],
-    relatedGuideSlugs: [
-      "timlalin-dunes-tickets-booking",
-      "timlalin-trip-prices",
-      "timlalin-dunes-tour-from-agadir",
-    ],
-    published: true,
-  },
-  {
-    slug: "half-day-vs-full-day-timlalin",
-    title: "Half Day or Full Day at Timlalin? How to Choose",
-    metaTitle: "Half Day or Full Day at Timlalin",
-    metaDescription:
-      "Half day vs full day at the Timlalin Dunes: what fits in each, sample timings from Agadir and which packages suit families, couples and surfers.",
-    category: "planning",
-    excerpt:
-      "Not sure how long to spend on the dunes? Match half-day and full-day shapes to your energy.",
-    intro:
-      "Choosing between a half day and a full day at Timlalin depends on transfers, heat and how many activities you want. From Agadir, driving already uses about two hours round trip — so activity time is what remains.",
-    sections: [
-      {
-        heading: "What fits in a half day",
-        list: [
-          "One main activity (quad, buggy or sandboarding)",
-          "Optional short tea stop",
-          "Return to Agadir or Taghazout by mid-afternoon",
-        ],
-      },
-      {
-        heading: "What fits in a full day",
-        list: [
-          "Two activities (for example quad + sandboarding)",
-          "Canyon walk or camel ride",
-          "Sunset tea before the drive back",
-        ],
-        image: media.sunsetCelebration,
-      },
-      {
-        heading: "Sample timing",
-        paragraphs: [
-          "More detailed hour-by-hour ideas live in our [day itinerary](/travel-guide/timlalin-dunes-day-itinerary). Package menus are in [Timlalin trip packages](/travel-guide/timlalin-trip-packages).",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Is a half day at Timlalin enough?",
-        answer:
-          "Yes for one focused activity plus photos. Choose a full day if you want combos and sunset.",
-      },
-      {
-        question: "What if I am staying in Imsouane?",
-        answer:
-          "Shorter transfers mean even a half day feels generous. See Timlalin from Imsouane.",
-      },
-    ],
-    heroImage: media.dinnerCampfire,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "sunset-tea", "canyon-tour"],
-    relatedGuideSlugs: [
-      "timlalin-dunes-day-itinerary",
-      "timlalin-trip-packages",
-      "best-time-to-visit-timlalin-dunes",
-    ],
-    published: true,
-  },
-  {
-    slug: "timlalin-desert-experience",
-    title: "Timlalin Desert: Coastal Dunes Experience near Agadir",
-    metaTitle: "Timlalin Desert near Agadir",
-    metaDescription:
-      "Timlalin desert near Agadir: Atlantic coastal dunes, guided rides and tea — how it feels, what to book and how the Timlalin desert differs from Sahara nights.",
-    category: "experiences",
-    excerpt:
-      "Timlalin desert day trips — coastal dunes with a desert mood, ocean always nearby.",
-    intro:
-      "Timlalin desert searches usually mean the coastal dunes near Tamri, not the inland Sahara. Wind-shaped sand, wide horizons and camel silhouettes create a desert mood within an hour of Agadir — with the ocean always nearby.",
-    sections: [
-      {
-        heading: "The feeling on the ground",
-        paragraphs: [
-          "Expect soft sand, strong light and sea breeze. From the crest you see both dune ridges and the Atlantic. That mix is the Timlalin signature — explained further in [what is Timlalin Morocco](/travel-guide/what-is-timlalin-morocco).",
-        ],
-        image: media.camelGroup,
-      },
-      {
-        heading: "Experiences that match the “desert” mood",
-        list: [
-          "Camel ride across the slopes",
-          "Sunset tea as the light turns gold",
-          "Moroccan dinner under lanterns",
-          "Quiet photos at blue hour",
-        ],
-      },
-      {
-        heading: "If you wanted the Sahara",
-        paragraphs: [
-          "Overnight Erg camps need long inland travel. Read [Timlalin vs Sahara](/travel-guide/timlalin-dunes-vs-sahara-desert) before you decide.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Is Timlalin a real desert?",
-        answer:
-          "It is a coastal dune field with a desert atmosphere, not the Sahara. You can still enjoy sand, camels and sunset tea as a day trip from Agadir.",
-      },
-      {
-        question: "What is the best Timlalin desert activity at sunset?",
-        answer:
-          "Camel rides and sunset tea are the classics. Book early in peak season.",
-      },
-    ],
-    heroImage: media.camelRide,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["camel-ride", "sunset-tea", "moroccan-dinner"],
-    relatedGuideSlugs: [
-      "timlalin-dunes-vs-sahara-desert",
-      "what-is-timlalin-morocco",
-      "watching-the-sunset-at-timlalin-dunes",
-    ],
+    relatedGuideSlugs: ["timlalin-dunes-tickets-booking", "timlalin-trip-prices", "timlalin-dunes-tour-from-agadir"],
     published: true,
   },
   {
@@ -882,65 +684,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.canyonTour,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["canyon-tour", "sunset-tea", "camel-ride"],
-    relatedGuideSlugs: [
-      "photography-tips-timlalin-dunes",
-      "exploring-the-timlalin-canyon",
-      "watching-the-sunset-at-timlalin-dunes",
-    ],
-    published: true,
-  },
-  {
-    slug: "visiting-tamri-near-timlalin",
-    title: "Timlalin Tamri: Village, Coast and Dunes Guide",
-    metaTitle: "Timlalin Tamri Dunes Guide",
-    metaDescription:
-      "Timlalin Tamri guide: banana country, Atlantic views and wildlife context. How Tamri connects to Timlalin Dunes activities from Agadir and Taghazout.",
-    category: "planning",
-    excerpt:
-      "Timlalin Tamri — the village landmark beside the dunes, explained before your day.",
-    intro:
-      "Timlalin Tamri ties the dunes to the nearest named settlement on the N1. Tamri is a coastal village known for banana agriculture and wild Atlantic scenery. The Timlalin dune field lies just beside this stretch of road, so many tours describe the meeting area in relation to Tamri.",
-    sections: [
-      {
-        heading: "Why Tamri matters for your trip",
-        paragraphs: [
-          "Guides use Tamri as a reference point when giving directions from Agadir or Imsouane. You do not need to tour the village itself to enjoy [Timlalin activities](/travel-guide/timlalin-dunes-activities), but knowing the name helps with maps and taxi instructions.",
-        ],
-      },
-      {
-        heading: "Nature along the Tamri coast",
-        paragraphs: [
-          "The wider coast is important habitat for the endangered northern bald ibis. Read [Tamri and the northern bald ibis](/travel-guide/tamri-and-the-northern-bald-ibis) before you explore with binoculars or a long lens.",
-        ],
-        image: media.coastSeaArch,
-      },
-      {
-        heading: "Practical stops",
-        paragraphs: [
-          "Fuel, cash and bigger shops are easier to handle in Agadir or Taghazout before you continue north. Bring water for the dunes regardless.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Is Timlalin the same as Tamri?",
-        answer:
-          "Tamri is the nearby village; Timlalin refers to the coastal dune landscape used for activities just beside this stretch of coast.",
-      },
-      {
-        question: "Do Timlalin tours stop in Tamri village?",
-        answer:
-          "Most focus on the dunes and canyon. Mention if you want a short village or viewpoint stop when you enquire.",
-      },
-    ],
-    heroImage: media.quadGroupLineup,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "canyon-tour"],
-    relatedGuideSlugs: [
-      "tamri-and-the-northern-bald-ibis",
-      "where-are-the-timlalin-dunes",
-      "how-to-get-to-timlalin-dunes-from-agadir",
-    ],
+    relatedGuideSlugs: ["photography-tips-timlalin-dunes", "exploring-the-timlalin-canyon", "watching-the-sunset-at-timlalin-dunes"],
     published: true,
   },
   {
@@ -992,126 +736,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.paradiseValleyPools,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "camel-ride"],
-    relatedGuideSlugs: [
-      "things-to-do-near-agadir",
-      "timlalin-dunes-tour-from-agadir",
-      "half-day-vs-full-day-timlalin",
-    ],
-    published: true,
-  },
-  {
-    slug: "where-are-the-timlalin-dunes",
-    title: "Timlalin Dunes: Where They Are near Agadir",
-    metaTitle: "Where Are the Timlalin Dunes?",
-    metaDescription:
-      "Where are the Timlalin Dunes? Morocco’s Atlantic coast near Tamri, about 60 km north of Agadir between Taghazout and Imsouane. Drive times and meeting tips.",
-    category: "planning",
-    excerpt:
-      "Timlalin Dunes location — distances from Agadir, Taghazout and Imsouane in plain language.",
-    intro:
-      "The Timlalin Dunes sit on the Atlantic side of Morocco’s N1 road near Tamri, roughly 60 km north of Agadir. The sand rises between the coastal highway and the ocean — a landmark for travellers heading toward Essaouira or down from Imsouane.",
-    sections: [
-      {
-        heading: "Distances at a glance",
-        list: [
-          "From Agadir: about 60 km / 50–60 minutes",
-          "From Taghazout: about 35 km / 30–40 minutes",
-          "From Imsouane: about 20 km / 20–30 minutes",
-        ],
-        image: media.quadOceanView,
-      },
-      {
-        heading: "How to recognise the place",
-        paragraphs: [
-          "Look for open dune hills on the seaward side of the N1 as you approach the Tamri stretch. Your TimlalinTrip confirmation gives the exact meeting point for your activity.",
-        ],
-      },
-      {
-        heading: "Next reads",
-        paragraphs: [
-          "Directions from the city: [how to get there from Agadir](/travel-guide/how-to-get-to-timlalin-dunes-from-agadir). Context: [what is Timlalin Morocco](/travel-guide/what-is-timlalin-morocco).",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Are the Timlalin Dunes in Agadir?",
-        answer:
-          "They are a day trip from Agadir — about an hour north near Tamri — not inside the city beach zone.",
-      },
-      {
-        question: "Are Timlalin and Timlaline the same place?",
-        answer:
-          "Yes. Spelling varies; both refer to the same coastal dune area.",
-      },
-    ],
-    heroImage: media.quadCoastRide,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride"],
-    relatedGuideSlugs: [
-      "what-is-timlalin-morocco",
-      "how-to-get-to-timlalin-dunes-from-agadir",
-      "visiting-tamri-near-timlalin",
-    ],
-    published: true,
-  },
-  {
-    slug: "sandboarding-at-timlalin-dunes",
-    title: "Timlalin Dunes Sandboarding: Session Guide from Agadir",
-    metaTitle: "Timlalin Dunes Sandboarding",
-    metaDescription:
-      "Timlalin dunes sandboarding near Agadir from €10: board included, beginner tips, best time of day and how to combine with quad or camel on the same trip.",
-    category: "activities",
-    excerpt:
-      "Timlalin dunes sandboarding — price, session flow and how to get the best runs.",
-    intro:
-      "Timlalin dunes sandboarding is one of the easiest ways to feel the coastal dunes: a board is provided, the sand is forgiving, and the ocean view from the crest is the backdrop. Sessions start from €10 per person with TimlalinTrip.",
-    sections: [
-      {
-        heading: "What you get",
-        list: [
-          "Board included in the from-€10 price",
-          "Guidance for sitting or standing starts",
-          "Runs on dune faces overlooking the Atlantic",
-        ],
-        paragraphs: [
-          "Full inclusions sit on the [sandboarding activity page](/activities/sandboarding-timlalin). Beginners should also read [sandboarding for beginners](/travel-guide/sandboarding-for-beginners).",
-        ],
-        image: media.sandboardingYoungRider,
-      },
-      {
-        heading: "Best time for soft sand",
-        paragraphs: [
-          "Morning and late afternoon are cooler. Midday sand can be hot on bare feet — bring closed shoes for the climb. Seasonal advice: [best time to visit Timlalin](/travel-guide/best-time-to-visit-timlalin-dunes).",
-        ],
-      },
-      {
-        heading: "Add a second activity",
-        paragraphs: [
-          "Combine with [quad](/travel-guide/quad-and-sandboarding-timlalin) or finish with [camel and sunset tea](/activities/sunset-tea) for a fuller Timlalin day.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How much is sandboarding at Timlalin Dunes?",
-        answer:
-          "From €10 per person with TimlalinTrip, board included. Pay on arrival after you confirm your slot.",
-      },
-      {
-        question: "Is Timlalin sandboarding suitable for beginners?",
-        answer:
-          "Yes. Most visitors are first-timers. Sitting runs are available before you try standing.",
-      },
-    ],
-    heroImage: media.sandboardingOceanView,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "camel-ride"],
-    relatedGuideSlugs: [
-      "sandboarding-for-beginners",
-      "quad-and-sandboarding-timlalin",
-      "hiking-the-timlalin-dunes",
-    ],
+    relatedGuideSlugs: ["things-to-do-near-agadir", "timlalin-dunes-tour-from-agadir", "timlalin-dunes-day-itinerary"],
     published: true,
   },
 ];

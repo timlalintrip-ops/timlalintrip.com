@@ -19,9 +19,9 @@ export const staticPageSeo = {
     path: "/activities",
   },
   travelGuide: {
-    title: "Timlalin & Timlaline Travel Guide",
+    title: "Timlalin Dunes Travel Guide",
     description:
-      "Guides to Timlalin Agadir and Timlaline Tamri: trip price, packages, tickets, canyon, quad, sandboarding, desert, photos and Imsouane day trips.",
+      "Plan a Timlalin Dunes trip from Agadir: prices, packages, directions, best time to visit, the canyon, quad and sandboarding tips, and day trips from surf towns.",
     path: "/travel-guide",
   },
   destinations: {

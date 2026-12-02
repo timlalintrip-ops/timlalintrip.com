@@ -40,7 +40,9 @@ export const metadata: Metadata = {
         url: siteConfig.favicon.src,
         sizes: `${siteConfig.favicon.width}x${siteConfig.favicon.height}`,
       },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
     type: "website",

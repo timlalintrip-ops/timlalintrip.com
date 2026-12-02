@@ -76,9 +76,9 @@ const activities: Activity[] = [
     shortName: "Sandboarding",
     summary:
       "Slide down giant golden dunes above the Atlantic — boards provided on site, perfect for beginners and families.",
-    metaTitle: "Sandboarding Timlalin Agadir – From €10",
+    metaTitle: "Sandboarding Timlalin Agadir: Dunes from €10",
     metaDescription:
-      "Sandboarding Timlalin Agadir on the Timlaline dunes near Tamri. Boards provided, beginner-friendly, from €10 per person. Pay on arrival — enquire today.",
+      "Sandboard the Timlalin (Timlaline) dunes near Tamri, north of Agadir: board and local guide included, beginner-friendly, from €10. Pay on arrival.",
     intro:
       "A sandboarding session at Timlalin is a bookable activity on the coastal dunes near Tamri: a local guide, a board provided on site, and a start price of €10 per person, paid on arrival.",
     overview: [
@@ -126,6 +126,11 @@ const activities: Activity[] = [
         question: "Is sandboarding suitable for beginners and children?",
         answer:
           "Yes. Sandboarding is beginner-friendly and popular with families. You can ride standing or sitting, and your local guide shows you how before your first run.",
+      },
+      {
+        question: "What is the best time of day for sandboarding?",
+        answer:
+          "Morning and late afternoon are cooler and the light is softer. Midday sand can be hot on bare feet, so bring closed shoes for the climb up the dune.",
       },
       gettingThereFaq,
     ],

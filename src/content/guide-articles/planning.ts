@@ -149,6 +149,11 @@ export const planningGuides: Guide[] = [
         answer:
           "Yes. Send an enquiry with the number of people and your preferred date, and mention where you are staying so pickup can be arranged.",
       },
+      {
+        question: "Can I surf and visit Timlalin on the same day?",
+        answer:
+          "Yes. Many surfers do a morning session, rest at lunchtime and head to the dunes in the late afternoon for a short activity and sunset tea.",
+      },
     ],
     heroImage: media.coastSeaArch,
     publishedAt: "2026-10-12",
@@ -282,6 +287,16 @@ export const planningGuides: Guide[] = [
           "Evening: [Moroccan dinner in the dunes](/activities/moroccan-dinner) before the drive home",
         ],
         image: media.dinnerCampfire,
+      },
+      {
+        heading: "Half day or full day?",
+        paragraphs: [
+          "From Agadir the drive already takes about two hours round trip, so a half day leaves time for one main activity. Staying in Imsouane or Taghazout, the shorter transfer makes a half day feel more generous.",
+        ],
+        list: [
+          "Half day: one main activity (quad, buggy or sandboarding), an optional tea stop, back by mid-afternoon",
+          "Full day: two activities such as quad and sandboarding, plus the canyon walk or a camel ride, then sunset tea before the drive back",
+        ],
       },
       {
         heading: "Tips for combining activities",
@@ -478,6 +493,11 @@ export const planningGuides: Guide[] = [
         answer:
           "The main Saharan dune fields are on the far side of the Atlas Mountains. Reaching Merzouga takes well over ten hours by road, so Sahara trips from Agadir are usually multi-day tours.",
       },
+      {
+        question: "Is Timlalin a real desert?",
+        answer:
+          "It is a coastal dune field with a desert atmosphere rather than part of the Sahara. You still get sand, camels and sunset tea, as an easy day trip from Agadir.",
+      },
     ],
     heroImage: media.camelRider,
     publishedAt: "2026-10-12",
@@ -512,6 +532,13 @@ export const planningGuides: Guide[] = [
         image: media.canyonFromAbove,
       },
       {
+        heading: "Tamri as your landmark on the N1",
+        paragraphs: [
+          "Tamri is a coastal village known for its banana plantations and wild Atlantic scenery. The Timlalin dune field lies beside this stretch of the N1, so guides and taxi drivers often describe the meeting area in relation to Tamri. You do not need to tour the village to enjoy the dunes, but knowing the name helps with maps and directions.",
+          "Fuel, cash and bigger shops are easier to handle in Agadir or Taghazout before you continue north. Bring water for the dunes regardless.",
+        ],
+      },
+      {
         heading: "How to visit responsibly",
         list: [
           "Keep a respectful distance from any birds you see and never approach nesting cliffs",
@@ -537,6 +564,11 @@ export const planningGuides: Guide[] = [
       {
         question: "How far is Tamri from the Timlalin Dunes?",
         answer: "Tamri is just north of the Timlalin Dunes on the N1 coastal road, a few minutes' drive away.",
+      },
+      {
+        question: "Is Timlalin the same as Tamri?",
+        answer:
+          "Tamri is the nearby village; Timlalin (also written Timlaline) is the coastal dune landscape just beside it where the activities take place.",
       },
     ],
     heroImage: media.canyonTour,

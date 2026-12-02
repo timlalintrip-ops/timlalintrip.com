@@ -77,9 +77,9 @@ export const siteConfig: SiteConfig = {
   favicon: { src: "/favicon.ico", width: 40, height: 40 },
   socialImage: {
     src: "/og-image.jpg",
-    width: 500,
-    height: 300,
-    alt: "TimlalinTrip logo — desert adventures in the Timlalin Dunes",
+    width: 1200,
+    height: 630,
+    alt: "Quad bike on the Timlalin Dunes above the Atlantic, with the TimlalinTrip logo",
   },
   contact: {
     email: "timlalintrip@gmail.com",
