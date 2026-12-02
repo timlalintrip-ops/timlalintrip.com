@@ -48,6 +48,21 @@ const nextConfig: NextConfig = {
     // scoped `remotePatterns` here if images are ever served from a CDN.
     localPatterns: [{ pathname: "/images/**" }, { pathname: "/logo/**" }],
   },
+  // Guides merged into the quad activity page keep their links and rankings.
+  async redirects() {
+    return [
+      {
+        source: "/travel-guide/quad-biking-near-agadir",
+        destination: "/activities/quad-biking-timlalin",
+        permanent: true,
+      },
+      {
+        source: "/travel-guide/timlalin-quad-biking-tickets",
+        destination: "/activities/quad-biking-timlalin",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

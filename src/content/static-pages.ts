@@ -6,10 +6,10 @@ import type { PageMetadataInput } from "@/lib/seo";
  */
 export const staticPageSeo = {
   home: {
-    title: "TimlalinTrip | Timlalin Agadir Dunes near Tamri",
+    title: "Timlalin Agadir Dunes: Quad, Sandboard & Canyon | TimlalinTrip",
     absoluteTitle: true,
     description:
-      "Timlalin Agadir (also Timlaline): dunes near Tamri with quad from €25, sandboarding from €10, canyon and camel. Book a Timlalin trip — pay on arrival.",
+      "Golden Timlalin dunes beside the Atlantic near Tamri, 1 hour north of Agadir. Quad from €25, sandboarding from €10, canyon walks and sunset tea. Pay on arrival.",
     path: "/",
   },
   activities: {

@@ -344,7 +344,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "Quad tickets and combo tickets",
         paragraphs: [
-          "Searches for Timlalin dunes quad tickets or quad sandboarding tickets still follow the same process — enquire for a shared slot rather than buying a barcode online. See [Timlalin quad biking tickets](/travel-guide/timlalin-quad-biking-tickets) and [quad and sandboarding](/travel-guide/quad-and-sandboarding-timlalin).",
+          "Searches for Timlalin dunes quad tickets or quad sandboarding tickets still follow the same process — enquire for a shared slot rather than buying a barcode online. See [quad biking at Timlalin](/activities/quad-biking-timlalin) and [quad and sandboarding](/travel-guide/quad-and-sandboarding-timlalin).",
         ],
       },
     ],
@@ -363,7 +363,7 @@ export const seoClusterGuides: Guide[] = [
     heroImage: media.quadHelmets,
     publishedAt: "2026-11-14",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride"],
-    relatedGuideSlugs: ["how-to-book-a-timlalin-trip", "timlalin-trip-prices", "timlalin-quad-biking-tickets"],
+    relatedGuideSlugs: ["how-to-book-a-timlalin-trip", "timlalin-trip-prices", "quad-and-sandboarding-timlalin"],
     published: true,
   },
   {
@@ -658,7 +658,7 @@ export const seoClusterGuides: Guide[] = [
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "buggy-adventure"],
     relatedGuideSlugs: [
       "timlalin-trip-packages",
-      "quad-biking-near-agadir",
+      "quad-or-buggy-timlalin",
       "sandboarding-for-beginners",
     ],
     published: true,
@@ -1052,65 +1052,6 @@ export const seoClusterGuides: Guide[] = [
       "what-is-timlalin-morocco",
       "how-to-get-to-timlalin-dunes-from-agadir",
       "visiting-tamri-near-timlalin",
-    ],
-    published: true,
-  },
-  {
-    slug: "timlalin-quad-biking-tickets",
-    title: "Timlalin Dunes Quad Tickets: Price and Booking",
-    metaTitle: "Timlalin Dunes Quad Tickets",
-    metaDescription:
-      "Timlalin dunes quad tickets from €25 per person for a guided ride near Agadir. How to reserve your Timlalin dunes quad slot and pay on arrival.",
-    category: "activities",
-    excerpt:
-      "Timlalin dunes quad tickets — price baseline, inclusions and booking steps.",
-    intro:
-      "Timlalin dunes quad tickets are reserved activity slots, not printable QR codes at a gate. TimlalinTrip’s guided [quad biking](/activities/quad-biking-timlalin) starts from €25 per person for about an hour on the coastal dunes, with helmet and briefing included.",
-    sections: [
-      {
-        heading: "What the from-€25 price covers",
-        list: [
-          "Guided quad ride of about one hour",
-          "Helmet and safety briefing",
-          "Local guide leading the group",
-        ],
-        paragraphs: [
-          "Hotel pickup is an optional extra. Exact totals appear in your enquiry reply — see also [Timlalin trip prices](/travel-guide/timlalin-trip-prices).",
-        ],
-      },
-      {
-        heading: "How to reserve your quad slot",
-        paragraphs: [
-          "Follow [how to book a Timlalin trip](/travel-guide/how-to-book-a-timlalin-trip): send date, time preference and hotel via [book now](/book-now). Pair with sandboarding using [quad and sandboarding](/travel-guide/quad-and-sandboarding-timlalin).",
-        ],
-        image: media.quadAction,
-      },
-      {
-        heading: "First-time riders",
-        paragraphs: [
-          "No licence is needed for this guided off-road format. Read [quad biking near Agadir](/travel-guide/quad-biking-near-agadir) for clothing and safety expectations.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How much are Timlalin quad tickets?",
-        answer:
-          "Guided quad biking with TimlalinTrip starts from €25 per person. Confirm extras such as pickup when you enquire.",
-      },
-      {
-        question: "Do children need separate quad tickets?",
-        answer:
-          "Age and passenger rules depend on the quad and conditions. Tell us ages in your enquiry so we can advise.",
-      },
-    ],
-    heroImage: media.quadTwoRiders,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "buggy-adventure"],
-    relatedGuideSlugs: [
-      "quad-biking-near-agadir",
-      "timlalin-dunes-tickets-booking",
-      "quad-and-sandboarding-timlalin",
     ],
     published: true,
   },

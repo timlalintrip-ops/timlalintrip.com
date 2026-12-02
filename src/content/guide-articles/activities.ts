@@ -158,83 +158,6 @@ export const activityGuides: Guide[] = [
     published: true,
   },
   {
-    slug: "quad-biking-near-agadir",
-    title: "Quad Biking near Agadir: What First-Time Riders Should Know",
-    metaTitle: "Quad Timlalin Agadir Guide",
-    metaDescription:
-      "Quad Timlalin Agadir / quad Timlaline guide: what to expect on a 1-hour ATV ride near Tamri, safety, what to wear and prices from €25. Pay on arrival.",
-    category: "activities",
-    excerpt:
-      "What happens on a guided quad ride, how to stay comfortable and safe, and why the Timlalin Dunes are a great place to start.",
-    intro:
-      "This is a first-timer's briefing: how a guided hour on the dunes is structured, how sand feels under the wheels, and what to wear. To enquire, see [quad biking at Timlalin](/activities/quad-biking-timlalin) — about one hour, from €25 per person, pay on arrival.",
-    sections: [
-      {
-        heading: "Why ride quads at Timlalin?",
-        paragraphs: [
-          "Many quad tours around Agadir take place on dusty tracks or flat ground. The Timlalin Dunes offer the real thing: golden sand, rolling ridges and ocean panoramas, about an hour north of Agadir near Tamri. The combination of dunes and sea makes the ride as scenic as it is exciting.",
-        ],
-        image: media.quadCoastRide,
-      },
-      {
-        heading: "What happens on the ride",
-        list: [
-          "Welcome and safety briefing: your guide explains the controls — throttle, brakes and how to handle sand",
-          "A short practice so you feel comfortable before setting off",
-          "Around one hour of guided riding across the dunes and sandy plains",
-          "Stops at viewpoints for photos and to take in the Atlantic coastline",
-          "Return to the meeting point, usually covered in a fine layer of sand",
-        ],
-      },
-      {
-        heading: "Riding on sand: tips for beginners",
-        paragraphs: [
-          "Sand behaves differently from a road: it shifts under the wheels and slows you down in softer patches. Keep a steady throttle rather than accelerating and braking sharply, look ahead rather than at the front wheels, and follow the line chosen by your guide. The guide adapts the pace to the group, so beginners never need to feel rushed.",
-        ],
-      },
-      {
-        heading: "What to wear",
-        list: [
-          "Closed shoes — trainers are perfect",
-          "Sunglasses or goggles to keep sand out of your eyes",
-          "A scarf or buff to cover your nose and mouth when riding behind others",
-          "Clothes you do not mind getting dusty",
-          "Sunscreen, even on cloudy days",
-        ],
-        image: media.quadHelmets,
-      },
-      {
-        heading: "Where to book",
-        paragraphs: [
-          "Duration, price and the enquiry form live on the [quad biking activity page](/activities/quad-biking-timlalin). The guided ride lasts about one hour and starts from €25 per person, paid on arrival. Hotel pickup can be added as an extra.",
-          "To compare vehicles, see [quad or buggy](/travel-guide/quad-or-buggy-timlalin). Many visitors add [sandboarding](/activities/sandboarding-timlalin) or a [canyon tour](/activities/canyon-tour) on the same day.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How much is quad biking near Agadir?",
-        answer:
-          "A one-hour guided quad ride in the Timlalin Dunes starts from €25 per person, paid on arrival. Hotel pickup can be added as an extra.",
-      },
-      {
-        question: "Do I need a driving licence for quad biking?",
-        answer:
-          "Requirements are confirmed with you when you enquire. No previous quad experience is needed — every ride starts with a briefing and is led by a guide.",
-      },
-      {
-        question: "How long does the quad tour last?",
-        answer: "The guided ride lasts about one hour, including stops for photos and views over the ocean.",
-      },
-    ],
-    heroImage: media.quadAction,
-    publishedAt: "2026-10-12",
-    updatedAt: "2026-10-21",
-    relatedActivitySlugs: ["quad-biking-timlalin", "buggy-adventure", "sandboarding-timlalin"],
-    relatedGuideSlugs: ["quad-or-buggy-timlalin", "staying-safe-on-the-dunes"],
-    published: true,
-  },
-  {
     slug: "quad-or-buggy-timlalin",
     title: "Quad or Buggy? Which Dune Ride Is Right for You",
     metaTitle: "Quad vs Buggy at Timlalin near Agadir",
@@ -283,7 +206,7 @@ export const activityGuides: Guide[] = [
         heading: "Practical details",
         paragraphs: [
           "The guided [quad ride](/activities/quad-biking-timlalin) lasts about one hour and starts from €25 per person. Duration, price and driving requirements for the [buggy tour](/activities/buggy-adventure) are confirmed when you enquire. In both cases a local guide leads the group, and you pay on arrival — no advance payment.",
-          "Whichever you choose, wear closed shoes, sunglasses and a scarf against the sand. Our [quad biking guide](/travel-guide/quad-biking-near-agadir) has more tips for first-time riders.",
+          "Whichever you choose, wear closed shoes, sunglasses and a scarf against the sand. Our [quad biking page](/activities/quad-biking-timlalin) has more tips for first-time riders.",
         ],
       },
     ],
@@ -302,7 +225,7 @@ export const activityGuides: Guide[] = [
     heroImage: media.buggy,
     publishedAt: "2026-10-12",
     relatedActivitySlugs: ["quad-biking-timlalin", "buggy-adventure"],
-    relatedGuideSlugs: ["quad-biking-near-agadir", "choosing-a-desert-activity"],
+    relatedGuideSlugs: ["staying-safe-on-the-dunes", "choosing-a-desert-activity"],
     published: true,
   },
   {

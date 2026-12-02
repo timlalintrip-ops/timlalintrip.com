@@ -441,7 +441,7 @@ export const experienceGuides: Guide[] = [
     heroImage: media.quadHelmets,
     publishedAt: "2026-10-12",
     relatedActivitySlugs: ["quad-biking-timlalin", "buggy-adventure", "sandboarding-timlalin"],
-    relatedGuideSlugs: ["what-to-pack-timlalin-dunes", "quad-biking-near-agadir"],
+    relatedGuideSlugs: ["what-to-pack-timlalin-dunes", "quad-or-buggy-timlalin"],
     published: true,
   },
 ];

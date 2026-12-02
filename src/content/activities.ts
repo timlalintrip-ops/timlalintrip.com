@@ -139,14 +139,16 @@ const activities: Activity[] = [
     shortName: "Quad Biking",
     summary:
       "A one-hour guided quad ride across towering golden dunes with panoramic Atlantic views — no experience needed.",
-    metaTitle: "Quad Timlalin Agadir – Timlaline from €25",
+    metaTitle: "Quad Timlalin Agadir: Guided Ride from €25",
     metaDescription:
-      "Quad Timlalin Agadir / quad Timlaline: guided 1-hour ATV ride on the dunes near Tamri. No experience needed, from €25. Pay on arrival — book by enquiry.",
+      "Guided 1-hour quad ride on the Timlalin (Timlaline) dunes near Tamri, north of Agadir: Atlantic views, beginner briefing, from €25. Pay on arrival.",
     intro:
-      "Book quad Timlalin Agadir — a one-hour guided Timlaline ATV ride: briefing, local guide, Atlantic viewpoints, from €25 per person, paid on arrival. No previous experience required.",
+      "A one-hour guided quad (ATV) ride across the Timlalin dunes near Tamri, with a safety briefing, a local guide and Atlantic viewpoints. From €25 per person, paid on arrival — no previous experience required.",
     overview: [
       "On a quad bike (ATV) you cover far more of the Timlalin / Timlaline landscape than on foot: sandy plains, dune ridges and lookouts where the dunes meet the ocean near Tamri, about 60 km north of Agadir. The guided ride lasts about one hour and starts from €25 per person.",
-      "Your local guide gives a full briefing before departure and rides with the group, adapting the pace to beginners and more confident riders. How sand feels under the wheels, what to wear and how the hour is structured are in the [first-timer quad guide](/travel-guide/quad-biking-near-agadir).",
+      "Many quad tours around Agadir run on dusty tracks or flat ground. Timlalin offers real dunes instead: golden sand, rolling ridges and ocean panoramas, which makes the ride as scenic as it is exciting.",
+      "Your local guide gives a full briefing before departure, lets you practise briefly, then rides with the group and adapts the pace to beginners and more confident riders. There is no online ticket gate: you reserve a slot by enquiry and pay on arrival.",
+      "Riding on sand is different from riding on a road: it shifts under the wheels and slows you down in softer patches. Keep a steady throttle rather than accelerating and braking sharply, look ahead rather than at the front wheels, and follow the line chosen by your guide.",
       "Quad Timlalin pairs well with [sandboarding](/activities/sandboarding-timlalin) or a [Timlalin Canyon](/activities/canyon-tour) tour, and the evening can finish with mint tea on the dunes at sunset.",
     ],
     expectations: [
@@ -156,7 +158,7 @@ const activities: Activity[] = [
       },
       {
         title: "Dunes and ocean panoramas",
-        text: "The route crosses golden sand and dune crests with wide views over the Atlantic coastline.",
+        text: "The route crosses golden sand and dune crests with wide views over the Atlantic coastline, with stops at viewpoints for photos.",
       },
       {
         title: "Sand, wind and adrenaline",
@@ -179,7 +181,13 @@ const activities: Activity[] = [
       meetingPoint,
       transport: hotelPickup,
       inclusions: ["Local guide for the whole ride", "Briefing before departure"],
-      whatToBring: ["Sunglasses", "Closed shoes", "Clothes you do not mind getting dusty", "A scarf or buff against sand and wind"],
+      whatToBring: [
+        "Sunglasses or goggles",
+        "Closed shoes — trainers are perfect",
+        "Clothes you do not mind getting dusty",
+        "A scarf or buff against sand and wind",
+        "Sunscreen, even on cloudy days",
+      ],
       bookingNotes: payOnArrival,
     },
     faqs: [
@@ -197,10 +205,25 @@ const activities: Activity[] = [
         question: "How long is the quad biking tour?",
         answer: "The guided quad ride lasts about one hour across the dunes, with stops for photos and views.",
       },
+      {
+        question: "Do I need a driving licence for quad biking?",
+        answer:
+          "Requirements are confirmed with you when you enquire. No previous quad experience is needed — every ride starts with a briefing and is led by a guide.",
+      },
+      {
+        question: "How do I get Timlalin quad tickets?",
+        answer:
+          "There are no printed tickets or online gate. Send an enquiry with your date, group size and hotel; we confirm the time and price, and you pay on arrival.",
+      },
+      {
+        question: "Can children ride a quad?",
+        answer:
+          "Age and passenger rules depend on the quad and the conditions on the day. Tell us the children's ages in your enquiry so we can advise.",
+      },
       gettingThereFaq,
     ],
     relatedSlugs: ["buggy-adventure", "sandboarding-timlalin", "canyon-tour"],
-    relatedGuideSlugs: ["quad-biking-near-agadir", "quad-or-buggy-timlalin", "staying-safe-on-the-dunes"],
+    relatedGuideSlugs: ["quad-and-sandboarding-timlalin", "quad-or-buggy-timlalin", "staying-safe-on-the-dunes"],
     published: true,
   },
   {
@@ -311,9 +334,9 @@ const activities: Activity[] = [
     shortName: "Canyon Tour",
     summary:
       "A guided 35–50 minute walk through dramatic rock formations and hidden canyon paths near Tamri.",
-    metaTitle: "Timlalin Canyon Agadir Tour – From €10",
+    metaTitle: "Timlalin Canyon (Tamri): Guided Walk from €10",
     metaDescription:
-      "Timlalin Canyon Agadir (Tamri canyon): guided 35–50 min walk through rock formations near the Timlaline dunes. From €10. Pay on arrival — enquire to book.",
+      "Walk the sandstone Timlalin Canyon near Tamri with a local guide: narrow passages, layered rock, 35–50 min from €10. Hotel pickup available, pay on arrival.",
     intro:
       "Timlalin Canyon Agadir is more than sand. A short guided walk near Tamri takes you into rock formations and hidden pathways — one of the most scenic surprises on the Timlaline coast north of Agadir.",
     overview: [

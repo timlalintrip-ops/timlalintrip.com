@@ -50,7 +50,7 @@ describe("buildMetadata", () => {
   it("does not append the brand twice on absolute titles", () => {
     const metadata = buildMetadata(staticPageSeo.home);
     expect(metadata.title).toEqual({ absolute: staticPageSeo.home.title });
-    expect(staticPageSeo.home.title.startsWith(`${siteConfig.name} |`)).toBe(true);
+    expect(staticPageSeo.home.title.endsWith(`| ${siteConfig.name}`)).toBe(true);
   });
 });
 
