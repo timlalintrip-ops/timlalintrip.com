@@ -37,7 +37,7 @@ export type Destination = {
 const hotelPickup =
   "Hotel pickup and drop-off from Agadir, Taghazout, Tamraght or Aourir — tell us where you are staying";
 const payOnArrival =
-  "Reserve now, pay on arrival — no deposit required. Send an enquiry and we confirm availability by email or WhatsApp.";
+  "Reserve now, pay on arrival — no deposit required. Send an enquiry or message us on WhatsApp, and we confirm availability.";
 
 const destinations: Destination[] = [
   {
@@ -133,7 +133,7 @@ const destinations: Destination[] = [
       {
         question: "Do I pay in advance?",
         answer:
-          "No deposit is required to reserve. Send an enquiry, we confirm availability, and you pay on arrival.",
+          "No deposit is required to reserve. Send an enquiry or a WhatsApp message, we confirm availability, and you pay on arrival.",
       },
     ],
     heroImage: media.paradiseValley,
@@ -229,7 +229,7 @@ const destinations: Destination[] = [
       {
         question: "Do I pay in advance?",
         answer:
-          "No deposit is required to reserve. Send an enquiry, we confirm availability, and you pay on arrival.",
+          "No deposit is required to reserve. Send an enquiry or a WhatsApp message, we confirm availability, and you pay on arrival.",
       },
     ],
     heroImage: media.crocoparc,
@@ -328,7 +328,7 @@ const destinations: Destination[] = [
       {
         question: "Do I pay in advance?",
         answer:
-          "No deposit is required to reserve. Send an enquiry, we confirm availability, and you pay on arrival.",
+          "No deposit is required to reserve. Send an enquiry or a WhatsApp message, we confirm availability, and you pay on arrival.",
       },
     ],
     heroImage: media.soussMassa,

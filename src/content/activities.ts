@@ -54,7 +54,7 @@ const meetingPoint = "Timlalin Dunes, near Tamri — about 60 km north of Agadir
 const hotelPickup = "Hotel pickup from Agadir, Taghazout or Imsouane available as an extra — tell us where you are staying";
 const dayTripPickup =
   "Hotel pickup from Agadir, Taghazout, Tamraght or Anza can be arranged — tell us where you are staying when you enquire";
-const payOnArrival = "No advance payment: you pay on arrival. Send an enquiry and we confirm availability by email.";
+const payOnArrival = "No advance payment: you pay on arrival. Send an enquiry or message us on WhatsApp, and we confirm availability.";
 
 /** Short pointer to the directions guides — full route copy lives on those pages. */
 const gettingThereFaq: Faq = {
@@ -66,7 +66,7 @@ const gettingThereFaq: Faq = {
 const paymentFaq: Faq = {
   question: "Do I need to pay in advance?",
   answer:
-    "No. There is no advance payment — you pay on arrival on the day of your activity. Send an enquiry with your preferred date and group size, and we confirm availability by email.",
+    "No. There is no advance payment — you pay on arrival on the day of your activity. Send an enquiry or a WhatsApp message with your preferred date and group size, and we confirm availability.",
 };
 
 const activities: Activity[] = [
@@ -104,9 +104,13 @@ const activities: Activity[] = [
     galleryImages: [
       media.sandboarding,
       media.sandboardingYoungRider,
+      media.sandboardingBoard,
       media.sandboardingOceanView,
       media.sandboardingClimb,
       media.sandboardingWalkUp,
+      media.sandboardingGroup,
+      media.sandboardingSlope,
+      media.dunesSelfie,
     ],
     practical: {
       price: "From €10 per person",
@@ -174,11 +178,17 @@ const activities: Activity[] = [
     galleryImages: [
       media.quadBiking,
       media.quadAction,
-      media.quadCoastRide,
-      media.quadOceanView,
-      media.quadGroupLineup,
       media.quadTwoRiders,
       media.quadDuneTop,
+      media.quadOceanView,
+      media.quadGroupLineup,
+      media.quadCoastRide,
+      media.quadRiderOcean,
+      media.quadHelmets,
+      media.quadFleet,
+      media.quadTrail,
+      media.quadYoungRider,
+      media.quadOrangeRider,
     ],
     practical: {
       duration: "1 hour",
@@ -218,7 +228,7 @@ const activities: Activity[] = [
       {
         question: "How do I get Timlalin quad tickets?",
         answer:
-          "There are no printed tickets or online gate. Send an enquiry with your date, group size and hotel; we confirm the time and price, and you pay on arrival.",
+          "There are no printed tickets or online gate. Send an enquiry or a WhatsApp message with your date, group size and hotel; we confirm the time and price, and you pay on arrival.",
       },
       {
         question: "Can children ride a quad?",
@@ -262,7 +272,7 @@ const activities: Activity[] = [
       },
     ],
     heroImage: media.buggy,
-    galleryImages: [media.buggy, media.buggyPair],
+    galleryImages: [media.buggy, media.buggyPair, media.buggySide],
     practical: {
       meetingPoint,
       transport: hotelPickup,
@@ -306,7 +316,14 @@ const activities: Activity[] = [
       },
     ],
     heroImage: media.camelRide,
-    galleryImages: [media.camelRide, media.camelTowardsDunes, media.camelSaddle, media.camelRider, media.camelGroup],
+    galleryImages: [
+      media.camelRide,
+      media.camelTowardsDunes,
+      media.camelSaddle,
+      media.camelRider,
+      media.camelGroup,
+      media.camelResting,
+    ],
     practical: {
       duration: "About 40 minutes",
       price: "From €20 per person",
@@ -364,7 +381,17 @@ const activities: Activity[] = [
       },
     ],
     heroImage: media.canyonTour,
-    galleryImages: [media.canyonTour, media.canyonVisitor, media.canyonFromAbove, media.coastSeaArch],
+    galleryImages: [
+      media.canyonTour,
+      media.canyonFromAbove,
+      media.canyonVisitor,
+      media.coastSeaArch,
+      media.canyonGroup,
+      media.canyonPath,
+      media.canyonRest,
+      media.canyonFamily,
+      media.canyonPassage,
+    ],
     practical: {
       duration: "35–50 minutes",
       price: "From €10 per person",
@@ -427,7 +454,15 @@ const activities: Activity[] = [
       },
     ],
     heroImage: media.sunsetTea,
-    galleryImages: [media.sunsetTea, media.sunsetDuneCampfire, media.sunsetCelebration],
+    galleryImages: [
+      media.sunsetTea,
+      media.sunsetDuneCampfire,
+      media.sunsetCelebration,
+      media.sunsetTeaSet,
+      media.sunsetOcean,
+      media.sunsetPicnic,
+      media.sunsetCanopy,
+    ],
     practical: {
       meetingPoint,
       transport: hotelPickup,
@@ -479,7 +514,15 @@ const activities: Activity[] = [
       },
     ],
     heroImage: media.moroccanDinner,
-    galleryImages: [media.moroccanDinner, media.dinnerLanterns, media.dinnerCampfire],
+    galleryImages: [
+      media.moroccanDinner,
+      media.dinnerCampfire,
+      media.dinnerLanterns,
+      media.dinnerCandles,
+      media.fireShow,
+      media.fireShowSparks,
+      media.dinnerNightCamp,
+    ],
     practical: {
       meetingPoint,
       transport: hotelPickup,

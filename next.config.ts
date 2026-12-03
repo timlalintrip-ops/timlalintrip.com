@@ -5,7 +5,8 @@ const isDev = process.env.NODE_ENV === "development";
 // Static (nonce-free) policy: nonces require per-request rendering, which is
 // incompatible with the prerendered/partially prerendered pages used here.
 // Next.js still needs inline scripts for its streamed RSC payload, hence
-// 'unsafe-inline' in script-src. Third-party origins are limited to GA4.
+// 'unsafe-inline' in script-src. Third-party origins are limited to GA4,
+// Cloudinary photos and the Google Maps embed.
 const googleAnalyticsOrigins = {
   scripts: "https://*.googletagmanager.com",
   images: "https://*.google-analytics.com https://*.googletagmanager.com",
@@ -17,9 +18,10 @@ const contentSecurityPolicy = [
   "default-src 'self'",
   `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} ${googleAnalyticsOrigins.scripts}`,
   "style-src 'self' 'unsafe-inline'",
-  `img-src 'self' data: blob: ${googleAnalyticsOrigins.images}`,
+  `img-src 'self' data: blob: https://res.cloudinary.com ${googleAnalyticsOrigins.images}`,
   "font-src 'self'",
   `connect-src 'self' ${googleAnalyticsOrigins.connect}`,
+  "frame-src https://www.google.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
@@ -56,8 +58,8 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
     qualities: [75],
-    // Only local photography and logo files may be optimised. Add narrowly
-    // scoped `remotePatterns` here if images are ever served from a CDN.
+    // Local destination photos and the logo are optimised here. Timlalin photos
+    // come from Cloudinary through the loader in CloudinaryImage instead.
     localPatterns: [{ pathname: "/images/**" }, { pathname: "/logo/**" }],
   },
   // Thin guides merged into stronger pages keep their links and rankings.

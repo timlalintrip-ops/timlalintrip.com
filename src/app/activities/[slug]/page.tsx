@@ -3,12 +3,15 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ActivityCard } from "@/components/activities/ActivityCard";
 import { PracticalDetails } from "@/components/activities/PracticalDetails";
-import { BookActivityButton } from "@/components/booking/BookActivityButton";
 import { BookingCta } from "@/components/booking/BookingCta";
 import { StickyBookingCard } from "@/components/booking/StickyBookingCard";
 import { StickyMobileBookBar } from "@/components/booking/StickyMobileBookBar";
+import { WhatsAppAvailabilityButton } from "@/components/booking/WhatsAppAvailabilityButton";
+import { MeetingPointMap } from "@/components/activities/MeetingPointMap";
+import { GoogleRating } from "@/components/reviews/GoogleRating";
 import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { BookActivityButton } from "@/components/booking/BookActivityButton";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { RichText } from "@/components/ui/RichText";
@@ -115,6 +118,7 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         breadcrumbs={breadcrumbs}
         image={activity.heroImage}
       >
+        <GoogleRating tone="light" className="mb-4" />
         {activity.practical?.price ? (
           <p className="mb-5 font-display text-3xl font-semibold tracking-tight text-orange sm:text-4xl">
             {activity.practical.price}
@@ -128,13 +132,14 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
             <span className="mt-1 block font-medium text-white/70">Pay on arrival · no deposit required</span>
           </p>
         )}
-        <div className="flex flex-col gap-3 sm:flex-row">
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <BookActivityButton
             label="Book this activity"
             activitySlug={activity.slug}
             activityName={activity.shortName}
             withArrow
           />
+          <WhatsAppAvailabilityButton activityName={activity.shortName} />
           <ButtonLink href="/activities" variant="outline-light">
             All activities
           </ButtonLink>
@@ -218,6 +223,8 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
 
           <PracticalDetails practical={activity.practical} hidePrice />
 
+          {isDunesActivity && <MeetingPointMap meetingPoint={activity.practical?.meetingPoint} />}
+
           {guides.length > 0 && (
             <section aria-labelledby="guides-title" className="mt-16 border-t border-sand-line pt-16">
               <h2
@@ -247,13 +254,16 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
             title={activity.shortName}
             price={activity.practical?.price}
             action={
-              <BookActivityButton
-                label="Book now"
-                activitySlug={activity.slug}
-                activityName={activity.shortName}
-                variant="dark"
-                className="w-full"
-              />
+              <div className="flex flex-col gap-3">
+                <BookActivityButton
+                  label="Book now"
+                  activitySlug={activity.slug}
+                  activityName={activity.shortName}
+                  variant="dark"
+                  className="w-full"
+                />
+                <WhatsAppAvailabilityButton activityName={activity.shortName} className="w-full px-4" />
+              </div>
             }
           />
         </div>
@@ -263,6 +273,7 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         reviews={reviews}
         title={`What guests say about ${activity.shortName.toLowerCase()}`}
         className="border-t border-sand-line"
+        showGoogleLinks
       />
 
       {related.length > 0 && (

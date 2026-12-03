@@ -1,5 +1,7 @@
 import Image from "next/image";
 import type { MediaAsset } from "@/content/media";
+import { isCloudinaryImage } from "@/lib/cloudinary";
+import { CloudinaryImage } from "./CloudinaryImage";
 import { ScenePlaceholder } from "./ScenePlaceholder";
 
 type SiteImageProps = {
@@ -31,15 +33,15 @@ export function SiteImage({
     return <ScenePlaceholder scene={image.scene} brief={showPlaceholderBrief ? image.brief : undefined} />;
   }
 
-  return (
-    <Image
-      src={image.src}
-      alt={meaningful ? image.alt : ""}
-      fill
-      sizes={sizes}
-      className={className}
-      style={image.focus ? { objectPosition: image.focus } : undefined}
-      {...(preload ? { preload: true } : { loading: "lazy" as const })}
-    />
-  );
+  const alt = meaningful ? image.alt : "";
+  const props = {
+    src: image.src,
+    fill: true,
+    sizes,
+    className,
+    style: image.focus ? { objectPosition: image.focus } : undefined,
+    ...(preload ? { preload: true } : { loading: "lazy" as const }),
+  };
+
+  return isCloudinaryImage(image.src) ? <CloudinaryImage alt={alt} {...props} /> : <Image alt={alt} {...props} />;
 }

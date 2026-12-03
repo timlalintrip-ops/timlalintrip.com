@@ -1,5 +1,7 @@
 import { QuoteIcon } from "@/components/ui/icons";
 import { reviewSource, type GuestReview } from "@/content/reviews";
+import { getGoogleBusiness } from "@/lib/google-business";
+import { GoogleRating } from "./GoogleRating";
 import { ReviewsMarquee } from "./ReviewsMarquee";
 
 /** Above this many reviews the cards scroll in a row instead of sitting in a grid. */
@@ -37,10 +39,20 @@ type ReviewsSectionProps = {
   eyebrow?: string;
   intro?: string;
   className?: string;
+  /** Shows the Google rating and links to read or write a review. */
+  showGoogleLinks?: boolean;
 };
 
-export function ReviewsSection({ reviews, title, eyebrow = "Guest reviews", intro, className = "" }: ReviewsSectionProps) {
+export function ReviewsSection({
+  reviews,
+  title,
+  eyebrow = "Guest reviews",
+  intro,
+  className = "",
+  showGoogleLinks = false,
+}: ReviewsSectionProps) {
   if (reviews.length === 0) return null;
+  const business = showGoogleLinks ? getGoogleBusiness() : undefined;
   const scrolling = reviews.length > MAX_GRID_REVIEWS;
 
   return (
@@ -52,6 +64,27 @@ export function ReviewsSection({ reviews, title, eyebrow = "Guest reviews", intr
             {title}
           </h2>
           {intro && <p className="mt-6 text-lg leading-relaxed text-muted">{intro}</p>}
+          {business && (
+            <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6">
+              <GoogleRating />
+              <a
+                href={business.reviewsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-semibold text-orange-deep underline underline-offset-4 hover:text-charcoal"
+              >
+                Read all reviews on Google
+              </a>
+              <a
+                href={business.writeReviewUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-semibold text-orange-deep underline underline-offset-4 hover:text-charcoal"
+              >
+                Write a review
+              </a>
+            </div>
+          )}
         </div>
       </div>
       {scrolling ? (

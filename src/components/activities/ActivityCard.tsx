@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { getActivityPath, type Activity } from "@/content/activities";
 import { BookActivityButton } from "@/components/booking/BookActivityButton";
+import { WhatsAppAvailabilityButton } from "@/components/booking/WhatsAppAvailabilityButton";
 import { ArrowIcon } from "@/components/ui/icons";
 import { SiteImage } from "@/components/ui/SiteImage";
 
@@ -63,12 +64,20 @@ export function ActivityCard({
             Discover
             <ArrowIcon className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
           </span>
-          <BookActivityButton
-            label="Book now"
-            activitySlug={activity.slug}
-            activityName={activity.shortName}
-            className="relative z-10 min-h-11 px-5"
-          />
+          <div className="relative z-10 flex items-center gap-2">
+            <WhatsAppAvailabilityButton
+              activityName={activity.shortName}
+              label={`Check ${activity.shortName} availability on WhatsApp`}
+              iconOnly
+              className="min-h-11 min-w-11"
+            />
+            <BookActivityButton
+              label="Book now"
+              activitySlug={activity.slug}
+              activityName={activity.shortName}
+              className="min-h-11 px-5"
+            />
+          </div>
         </div>
       </div>
     </article>

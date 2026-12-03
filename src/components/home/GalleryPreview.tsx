@@ -13,7 +13,7 @@ const tiles: { image: MediaAsset; className: string; sizes: string }[] = [
   { image: media.camelTowardsDunes, ...small },
   { image: media.buggyPair, ...small },
   { image: media.dinnerLanterns, ...small },
-  { image: media.sandboardingYoungRider, ...wide },
+  { image: media.sandboardingBoard, ...wide },
   { image: media.canyonFromAbove, ...wide },
 ];
 

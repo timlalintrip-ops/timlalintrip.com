@@ -83,6 +83,9 @@ export const guestReviews: GuestReview[] = [
   },
 ];
 
+/** Reviews that mention the activity, topped up with general reviews so every page shows some. */
 export function getReviewsForActivity(slug: string, limit = 3): GuestReview[] {
-  return guestReviews.filter((review) => review.activitySlugs.includes(slug)).slice(0, limit);
+  const specific = guestReviews.filter((review) => review.activitySlugs.includes(slug));
+  const others = guestReviews.filter((review) => !review.activitySlugs.includes(slug));
+  return [...specific, ...others].slice(0, limit);
 }

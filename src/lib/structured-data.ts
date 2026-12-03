@@ -1,5 +1,6 @@
 import type { Activity } from "@/content/activities";
 import { stripRichText, type Guide } from "@/content/guides";
+import { getGoogleBusiness } from "./google-business";
 import { absoluteUrl, siteConfig } from "./site-config";
 
 /**
@@ -22,6 +23,11 @@ const servedAreas = ["Agadir", "Taghazout", "Imsouane", "Tamri"];
 
 export function organizationSchema(): JsonLdObject {
   const { contact, logo, socialProfiles } = siteConfig;
+  const business = getGoogleBusiness();
+  const sameAs = [
+    ...socialProfiles.map((profile) => profile.url),
+    ...(business ? [`https://maps.google.com/?cid=${business.profile.cid}`] : []),
+  ];
   return {
     "@type": "Organization",
     "@id": organizationId,
@@ -33,7 +39,8 @@ export function organizationSchema(): JsonLdObject {
     ...(logo ? { logo: absoluteUrl(logo.src) } : {}),
     ...(contact.email ? { email: contact.email } : {}),
     ...(contact.phone ? { telephone: contact.phone } : {}),
-    ...(socialProfiles.length > 0 ? { sameAs: socialProfiles.map((profile) => profile.url) } : {}),
+    ...(business ? { hasMap: business.mapsUrl } : {}),
+    ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }
 

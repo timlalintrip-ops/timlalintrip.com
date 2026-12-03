@@ -28,7 +28,7 @@ export function FloatingActions() {
 
   return (
     // Below the mobile menu (z-40) so the open menu covers these buttons.
-    <div className="pointer-events-none fixed right-4 bottom-4 z-30 flex flex-col items-center gap-3 sm:right-6 sm:bottom-6">
+    <div className="pointer-events-none fixed right-4 bottom-4 z-30 flex flex-col items-center gap-3 sm:right-6 sm:bottom-6 max-lg:[body:has([data-mobile-book-bar])_&]:bottom-28">
       <button
         type="button"
         onClick={scrollToTop}
@@ -48,7 +48,7 @@ export function FloatingActions() {
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Chat with us on WhatsApp"
-          className="group pointer-events-auto relative grid size-14 place-items-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform duration-300 ease-out-soft hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
+          className="group pointer-events-auto relative grid size-14 place-items-center rounded-full bg-[#25D366] max-lg:[body:has([data-mobile-book-bar])_&]:hidden text-white shadow-lg transition-transform duration-300 ease-out-soft hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366]"
         >
           <span
             aria-hidden="true"

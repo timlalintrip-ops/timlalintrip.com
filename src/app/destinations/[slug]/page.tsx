@@ -3,13 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PracticalDetails } from "@/components/activities/PracticalDetails";
 import { ActivityCard } from "@/components/activities/ActivityCard";
-import { BookActivityButton } from "@/components/booking/BookActivityButton";
 import { BookingCta } from "@/components/booking/BookingCta";
 import { StickyBookingCard } from "@/components/booking/StickyBookingCard";
 import { StickyMobileBookBar } from "@/components/booking/StickyMobileBookBar";
+import { WhatsAppAvailabilityButton } from "@/components/booking/WhatsAppAvailabilityButton";
 import { DestinationCard } from "@/components/destinations/DestinationCard";
 import { GuideCard } from "@/components/guides/GuideCard";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { BookActivityButton } from "@/components/booking/BookActivityButton";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { RichText } from "@/components/ui/RichText";
@@ -99,13 +100,14 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
         breadcrumbs={breadcrumbs}
         image={destination.heroImage}
       >
-        <div className="flex flex-col gap-3 sm:flex-row">
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <BookActivityButton
             label="Reserve this trip"
             activitySlug={destination.slug}
             activityName={destination.shortName}
             withArrow
           />
+          <WhatsAppAvailabilityButton activityName={destination.shortName} />
           <ButtonLink href="/destinations" variant="outline-light">
             All destinations
           </ButtonLink>
@@ -229,13 +231,16 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
             title={destination.shortName}
             price={destination.practical?.price}
             action={
-              <BookActivityButton
-                label="Reserve now"
-                activitySlug={destination.slug}
-                activityName={destination.shortName}
-                variant="dark"
-                className="w-full"
-              />
+              <div className="flex flex-col gap-3">
+                <BookActivityButton
+                  label="Reserve now"
+                  activitySlug={destination.slug}
+                  activityName={destination.shortName}
+                  variant="dark"
+                  className="w-full"
+                />
+                <WhatsAppAvailabilityButton activityName={destination.shortName} className="w-full px-4" />
+              </div>
             }
           />
         </div>
@@ -284,7 +289,11 @@ export default async function DestinationPage({ params }: PageProps<"/destinatio
       )}
 
       <div className="pb-24 lg:pb-0">
-        <BookingCta />
+        <BookingCta
+          title={`Ready for ${destination.shortName}?`}
+          activitySlug={destination.slug}
+          activityName={destination.shortName}
+        />
       </div>
 
       <StickyMobileBookBar

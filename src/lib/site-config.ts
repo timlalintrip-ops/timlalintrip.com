@@ -62,6 +62,21 @@ type SiteConfig = {
   socialProfiles: SocialProfile[];
   /** GA4 measurement ID. Public in page source; omit to disable the tag. */
   googleAnalyticsId?: string;
+  googleBusiness?: GoogleBusinessProfile;
+};
+
+export type GoogleBusinessProfile = {
+  name: string;
+  /** Google Maps place ID (starts with "ChIJ"). */
+  placeId: string;
+  /** Decimal customer ID used by maps.google.com/?cid= links. */
+  cid: string;
+  latitude: number;
+  longitude: number;
+  /** Shown as-is on the site. Update both values (and checkedAt) when they change on Google. */
+  rating: number;
+  reviewCount: number;
+  checkedAt: string;
 };
 
 export const siteConfig: SiteConfig = {
@@ -90,6 +105,16 @@ export const siteConfig: SiteConfig = {
     { network: "instagram", label: "Instagram", url: "https://www.instagram.com/timlalin_trip" },
   ],
   googleAnalyticsId: "G-SV64J2XFNT",
+  googleBusiness: {
+    name: "Timlalin Trip",
+    placeId: "ChIJ9dx3WABZsg0RKDUvVbt7dSU",
+    cid: "2699199596196738344",
+    latitude: 30.6954764,
+    longitude: -9.8261396,
+    rating: 4.7,
+    reviewCount: 136,
+    checkedAt: "2026-12-03",
+  },
 };
 
 export type NavItem = {

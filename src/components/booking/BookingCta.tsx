@@ -1,5 +1,6 @@
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { BookActivityButton } from "./BookActivityButton";
+import { WhatsAppAvailabilityButton } from "./WhatsAppAvailabilityButton";
 
 type BookingCtaProps = {
   title?: string;
@@ -28,19 +29,24 @@ export function BookingCta({
         </div>
         <div className="flex flex-col gap-4 lg:items-end">
           {activitySlug ? (
-            <BookActivityButton
-              label={`Book ${activityName ?? "this activity"}`}
-              activitySlug={activitySlug}
-              activityName={activityName}
-              withArrow
-              className="min-h-14 px-8 text-base"
-            />
+            <div className="flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
+              <BookActivityButton
+                label={`Book ${activityName ?? "this activity"}`}
+                activitySlug={activitySlug}
+                activityName={activityName}
+                withArrow
+                className="min-h-14 px-8 text-base"
+              />
+              <WhatsAppAvailabilityButton activityName={activityName} className="min-h-14 px-8 text-base" />
+            </div>
           ) : (
             <ButtonLink href="/book-now" withArrow className="min-h-14 px-8 text-base">
               Start your enquiry
             </ButtonLink>
           )}
-          <p className="text-sm text-muted-inverse">An enquiry is not a confirmed booking.</p>
+          <p className="text-sm text-muted-inverse">
+            An enquiry is not a confirmed booking.
+          </p>
         </div>
       </div>
     </section>
