@@ -96,7 +96,7 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
               sizes: "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw",
             };
   const faqs = activity.faqs ?? [];
-  const reviews = getReviewsForActivity(activity.slug);
+  const reviews = getReviewsForActivity(activity.slug, 8);
   const isDunesActivity = activity.kind !== "day-trip";
 
   return (
@@ -273,7 +273,6 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
         reviews={reviews}
         title={`What guests say about ${activity.shortName.toLowerCase()}`}
         className="border-t border-sand-line"
-        showGoogleLinks
       />
 
       {related.length > 0 && (

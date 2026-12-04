@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { MeetingPointMap } from "@/components/activities/MeetingPointMap";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { PageHero } from "@/components/ui/PageHero";
 import { PlaceholderNote } from "@/components/ui/PlaceholderNote";
 import { SocialLinks } from "@/components/ui/SocialLinks";
+import { dunesMeetingPoint } from "@/content/activities";
 import { staticPageSeo } from "@/content/static-pages";
 import { buildMetadata } from "@/lib/seo";
 import { hasContactDetails, siteConfig } from "@/lib/site-config";
@@ -148,6 +150,15 @@ export default function ContactPage() {
           </div>
         </div>
       </section>
+
+      <div className="container-site pb-20 sm:pb-28">
+        <MeetingPointMap
+          eyebrow="Location"
+          title="Find us"
+          meetingPoint={dunesMeetingPoint}
+          className="border-t border-sand-line pt-16 sm:pt-20"
+        />
+      </div>
     </>
   );
 }

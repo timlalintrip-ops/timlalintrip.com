@@ -8,6 +8,8 @@ export type GuestReview = {
   author: string;
   /** Google "Local Guide" badge shown next to the reviewer's name. */
   localGuide?: boolean;
+  /** Stars the reviewer gave on Google (1–5). Leave unset until checked on Google: no stars are shown without it. */
+  rating?: number;
   text: string;
   /** Activity slugs the review mentions, used to show it on those activity pages. */
   activitySlugs: string[];

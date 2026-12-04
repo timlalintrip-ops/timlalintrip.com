@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { getActivityPath, getPublishedActivities } from "@/content/activities";
+import { dunesMeetingPoint, getActivityPath, getPublishedActivities } from "@/content/activities";
+import { getGoogleBusiness } from "@/lib/google-business";
 import {
   footerNavigation,
   hasContactDetails,
@@ -8,6 +9,7 @@ import {
   siteConfig,
   type NavItem,
 } from "@/lib/site-config";
+import { MapPinIcon } from "@/components/ui/icons";
 import { SocialLinks } from "@/components/ui/SocialLinks";
 import { CopyrightYear } from "./CopyrightYear";
 import { Logo } from "./Logo";
@@ -77,6 +79,55 @@ function ContactColumn() {
   );
 }
 
+/**
+ * "Find us" row with the Google Maps location; the map loads only when the footer comes near. Hidden on pages that
+ * already show the map in their content (activity and contact pages).
+ */
+function FooterMap() {
+  const business = getGoogleBusiness();
+  if (!business) return null;
+
+  return (
+    <div className="grid gap-8 border-b border-charcoal-line py-14 lg:grid-cols-[1fr_1.6fr] lg:items-center lg:gap-14 [body:has([data-meeting-map])_&]:hidden">
+      <div>
+        <h2 className="mb-5 font-sans text-xs font-semibold tracking-[0.2em] text-orange uppercase">Find us</h2>
+        <p className="flex gap-3 text-lg leading-relaxed text-white/85">
+          <MapPinIcon className="mt-1 size-5 shrink-0 text-orange" />
+          <span>{dunesMeetingPoint}</span>
+        </p>
+        <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
+          <a
+            href={business.directionsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-12 items-center justify-center bg-orange px-6 text-sm font-semibold tracking-wide text-charcoal transition-colors hover:bg-white"
+          >
+            Get directions
+          </a>
+          <a
+            href={business.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-12 items-center justify-center border border-white/30 px-6 text-sm font-semibold tracking-wide text-white transition-colors hover:border-white hover:bg-white hover:text-charcoal"
+          >
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+      <div className="relative aspect-[4/3] overflow-hidden border border-charcoal-line bg-charcoal-line sm:aspect-[16/9]">
+        <iframe
+          src={business.embedUrl}
+          title={`${business.profile.name} location on Google Maps`}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          allowFullScreen
+          className="absolute inset-0 size-full border-0 grayscale transition-[filter] duration-500 hover:grayscale-0 focus:grayscale-0"
+        />
+      </div>
+    </div>
+  );
+}
+
 export function SiteFooter() {
   const activityLinks: NavItem[] = getPublishedActivities().map((activity) => ({
     label: activity.shortName,
@@ -104,6 +155,7 @@ export function SiteFooter() {
             <FooterColumn title="Legal" items={legalNavigation} />
           </div>
         </div>
+        <FooterMap />
         <div className="flex flex-col gap-3 pt-8 text-xs text-muted-inverse sm:flex-row sm:items-center sm:justify-between sm:pr-20 2xl:pr-0">
           <p>
             © <CopyrightYear /> {siteConfig.name}. All rights reserved.

@@ -4,18 +4,30 @@ import { getGoogleBusiness } from "@/lib/google-business";
 type MeetingPointMapProps = {
   /** Plain-text meeting point shown above the map. */
   meetingPoint?: string;
+  eyebrow?: string;
+  title?: string;
+  /** Unique id for the heading on pages that show more than one map. */
+  headingId?: string;
+  className?: string;
 };
 
 /** Google Maps embed of the meeting point, with directions links. Loads only when scrolled near. */
-export function MeetingPointMap({ meetingPoint }: MeetingPointMapProps) {
+export function MeetingPointMap({
+  meetingPoint,
+  eyebrow = "Location",
+  title = "Where we meet",
+  headingId = "map-title",
+  className = "mt-16 border-t border-sand-line pt-16 sm:mt-20 sm:pt-20",
+}: MeetingPointMapProps) {
   const business = getGoogleBusiness();
   if (!business) return null;
 
   return (
-    <section aria-labelledby="map-title" className="mt-16 border-t border-sand-line pt-16 sm:mt-20 sm:pt-20">
-      <p className="eyebrow mb-4 text-orange-deep">Location</p>
-      <h2 id="map-title" className="text-headline font-semibold">
-        Where we meet
+    // data-meeting-map hides the footer's copy of the same map on this page.
+    <section aria-labelledby={headingId} className={className} data-meeting-map>
+      <p className="eyebrow mb-4 text-orange-deep">{eyebrow}</p>
+      <h2 id={headingId} className="text-headline font-semibold">
+        {title}
       </h2>
       {meetingPoint && (
         <p className="mt-6 flex max-w-2xl gap-3 text-lg leading-relaxed text-charcoal/80">

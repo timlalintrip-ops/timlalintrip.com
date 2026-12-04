@@ -50,7 +50,10 @@ export type Activity = {
   published: boolean;
 };
 
-const meetingPoint = "Timlalin Dunes, near Tamri — about 60 km north of Agadir on the N1 coastal road";
+/** Where the dunes activities start; also shown under the maps in the footer and on the contact page. */
+export const dunesMeetingPoint =
+  "Timlalin Dunes, near Tamri — about 60 km north of Agadir on the N1 coastal road";
+const meetingPoint = dunesMeetingPoint;
 const hotelPickup = "Hotel pickup from Agadir, Taghazout or Imsouane available as an extra — tell us where you are staying";
 const dayTripPickup =
   "Hotel pickup from Agadir, Taghazout, Tamraght or Anza can be arranged — tell us where you are staying when you enquire";
