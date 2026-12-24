@@ -49,6 +49,9 @@ const mergedGuides: Record<string, string> = {
   "timlalin-from-imsouane": "/travel-guide/timlalin-dunes-from-taghazout-and-imsouane",
   "timlalin-desert-experience": "/travel-guide/timlalin-dunes-vs-sahara-desert",
   "where-are-the-timlalin-dunes": "/travel-guide/what-is-timlalin-morocco",
+  "timlalin-trip-packages": "/packages",
+  "quad-and-sandboarding-timlalin": "/packages/quad-and-sandboarding",
+  "timlalin-dunes-activities": "/activities",
 };
 
 const nextConfig: NextConfig = {

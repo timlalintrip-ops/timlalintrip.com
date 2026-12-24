@@ -29,7 +29,7 @@ src/
     seo/               JSON-LD serializer
     ui/                Buttons, breadcrumbs, page hero, images, placeholders, legal layout
   content/             All editable content (typed data)
-    activities.ts  guides.ts  media.ts  home.ts  legal.ts
+    activities.ts  packages.ts  guides.ts  media.ts  home.ts  legal.ts
   lib/
     site-config.ts     Brand, domain, navigation, contact details
     seo.ts             Per-page metadata builder
@@ -45,6 +45,7 @@ src/
 | What | Where |
 | --- | --- |
 | Activities (text, practical info, FAQs, related links, publish flag) | `src/content/activities.ts` |
+| Packages (activities included, price, plan, FAQs, publish flag) | `src/content/packages.ts` |
 | Travel guide articles | `src/content/guides.ts` |
 | Photos | `src/content/media.ts` + files in `public/images/` |
 | Logo, favicon, social sharing image | `public/logo/logo.png`, `public/favicon.ico`, `public/og-image.jpg` — referenced from `src/lib/site-config.ts` |

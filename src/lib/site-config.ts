@@ -125,6 +125,7 @@ export type NavItem = {
 export const primaryNavigation: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Activities", href: "/activities" },
+  { label: "Packages", href: "/packages" },
   { label: "Destinations", href: "/destinations" },
   { label: "About Us", href: "/about-us" },
   { label: "Travel Guide", href: "/travel-guide" },
@@ -134,6 +135,7 @@ export const primaryNavigation: NavItem[] = [
 export const footerNavigation: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "Activities", href: "/activities" },
+  { label: "Packages", href: "/packages" },
   { label: "Destinations", href: "/destinations" },
   { label: "Gallery", href: "/gallery" },
   { label: "About Us", href: "/about-us" },

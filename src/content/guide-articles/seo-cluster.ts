@@ -3,31 +3,45 @@ import { media } from "../media";
 
 /**
  * Keyword-focused guides for Timlalin search demand
- * (prices, packages, tickets, Marrakech, Imsouane, petit train, etc.).
+ * (prices, tickets, Marrakech, Imsouane, petit train, etc.). Packages have their
+ * own pages: see src/content/packages.ts.
  */
 export const seoClusterGuides: Guide[] = [
   {
     slug: "timlalin-trip-prices",
-    title: "Timlalin Trip Price: Costs from Agadir (2026)",
+    title: "Timlalin Trip Price: Activities and Packages from Agadir",
     metaTitle: "Timlalin Trip Price from Agadir",
     metaDescription:
-      "Timlalin trip price from Agadir: sandboarding from €10, quad from €25, camel from €20, canyon from €10. See what is included and how to get a quote.",
+      "Timlalin trip price from Agadir: sandboarding and canyon from €10, camel from €20, quad from €25, packages from €30. What is included and what costs extra.",
     category: "planning",
     excerpt:
-      "Clear Timlalin trip price list — starting costs and what is confirmed when you enquire.",
+      "The full Timlalin price list: single activities, packages and what is confirmed when you enquire.",
     intro:
       "Looking up Timlalin trip price? Here are TimlalinTrip starting prices for dune activities near Tamri, north of Agadir. Extras such as hotel pickup are confirmed when you enquire. You pay on arrival — no deposit is required to reserve.",
     sections: [
       {
         heading: "Published starting prices",
         paragraphs: [
-          "These are TimlalinTrip starting prices for the dunes near Tamri, about an hour north of Agadir. Combos, group size and pickup change the final total, so treat the figures below as a baseline.",
+          "These are TimlalinTrip starting prices for the dunes near Tamri, about an hour north of Agadir. They are per person for one activity. If you want two or more, look at the package prices below first.",
         ],
         list: [
           "[Sandboarding](/activities/sandboarding-timlalin): from €10 per person (board included)",
           "[Quad biking](/activities/quad-biking-timlalin): from €25 per person (about one hour guided ride)",
           "[Camel ride](/activities/camel-ride): from €20 per person",
           "[Canyon tour](/activities/canyon-tour): from €10 per person",
+        ],
+      },
+      {
+        heading: "Package prices",
+        paragraphs: [
+          "Booked together, activities cost less than one by one. Quad and sandboarding start from €35 separately, for example, and €30 as a package. [Compare all Timlalin packages](/packages) to see what each one includes.",
+        ],
+        list: [
+          "[Quad and sandboarding](/packages/quad-and-sandboarding): from €30 per person",
+          "[Camel ride, sandboarding and sunset tea](/packages/camel-sandboarding-sunset-tea): from €30 per person",
+          "[Quad, camel, sandboarding and canyon](/packages/quad-camel-sandboarding-canyon): from €45 per person",
+          "[Full adventure with sunset tea](/packages/full-timlalin-adventure): from €50 per person",
+          "[Full day with dinner in the dunes](/packages/full-day-with-dinner): from €70 per person",
         ],
       },
       {
@@ -40,7 +54,7 @@ export const seoClusterGuides: Guide[] = [
         heading: "What usually affects the total",
         list: [
           "Hotel pickup from Agadir, Taghazout or Imsouane (extra when arranged)",
-          "Combining two activities in one outing",
+          "Swapping or adding an activity in a package",
           "Group size and preferred departure time",
           "Seasonal demand on popular sunset slots",
         ],
@@ -49,7 +63,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "How to get an exact quote",
         paragraphs: [
-          "Send an [enquiry](/book-now) with your dates, hotel, group size and the activities you want. We reply with availability and a clear total. For package ideas, see [Timlalin trip packages](/travel-guide/timlalin-trip-packages).",
+          "Send an [enquiry](/book-now) with your dates, hotel, group size and the activities you want. We reply with availability and a clear total.",
         ],
       },
     ],
@@ -57,7 +71,7 @@ export const seoClusterGuides: Guide[] = [
       {
         question: "What is the Timlalin trip price from Agadir?",
         answer:
-          "It depends on the activity. Sandboarding starts from €10, quad biking from €25, camel rides from €20 and the canyon tour from €10. Pickup and combos are confirmed when you enquire.",
+          "It depends on the activity. Sandboarding starts from €10, quad biking from €25, camel rides from €20 and the canyon tour from €10. Packages start from €30 per person. Hotel pickup is extra and confirmed when you enquire.",
       },
       {
         question: "Do I pay the Timlalin trip price online in advance?",
@@ -67,67 +81,9 @@ export const seoClusterGuides: Guide[] = [
     ],
     heroImage: media.sandboarding,
     publishedAt: "2026-11-14",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "camel-ride", "canyon-tour"],
-    relatedGuideSlugs: ["timlalin-trip-packages", "timlalin-dunes-tickets-booking", "how-to-book-a-timlalin-trip"],
-    published: true,
-  },
-  {
-    slug: "timlalin-trip-packages",
-    title: "Timlalin Trip Packages: Combos from Agadir",
-    metaTitle: "Timlalin Trip Packages from Agadir",
-    metaDescription:
-      "Timlalin trip packages from Agadir: quad and sandboarding, camel with sunset tea, canyon with dunes. Build a half day or full day that fits your group.",
-    category: "planning",
-    excerpt:
-      "Timlalin trip packages — ready-made combos from a short adrenaline slot to a full coastal day.",
-    intro:
-      "Timlalin trip packages mean two or more experiences booked together so transfers, timing and price stay coherent. Below are the combinations guests ask for most often. Exact package prices are confirmed when you [enquire](/book-now).",
-    sections: [
-      {
-        heading: "Popular dune combos",
-        list: [
-          "Quad + sandboarding — ride first, then board the slopes",
-          "Camel ride + sunset tea — slower pace and golden light",
-          "Canyon tour + dunes — stone walls and open sand in one day",
-          "Sandboarding + camel — active morning, relaxed afternoon",
-        ],
-        image: media.quadTwoRiders,
-      },
-      {
-        heading: "Half-day versus full-day packages",
-        paragraphs: [
-          "A half day often covers one motorised activity plus tea or a short walk. A full day can add the [canyon](/activities/canyon-tour), a [camel ride](/activities/camel-ride) and [sunset tea](/activities/sunset-tea). See [half-day and full-day itineraries](/travel-guide/timlalin-dunes-day-itinerary) for timing.",
-        ],
-      },
-      {
-        heading: "Dunes plus Agadir day trips",
-        paragraphs: [
-          "Many visitors spend one day at Timlalin and another at [Paradise Valley](/destinations/paradise-valley) or [Crocoparc](/destinations/crocoparc). Combining everything into a single rushed day is possible but tiring — ask us for a realistic schedule.",
-        ],
-      },
-      {
-        heading: "How packages are priced",
-        paragraphs: [
-          "Published starting prices (for example quad from €25 and sandboarding from €10) form the base. Pickup, tea and dinner are added when requested. Read [Timlalin trip prices](/travel-guide/timlalin-trip-prices) for the current list.",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Can I book quad and sandboarding together?",
-        answer:
-          "Yes. Quad plus sandboarding is one of the most requested Timlalin packages. Tell us your preferred order and pickup hotel when you enquire.",
-      },
-      {
-        question: "Are packages cheaper than booking separately?",
-        answer:
-          "Combining activities often simplifies transfers and timing. The final package price is confirmed in your enquiry reply.",
-      },
-    ],
-    heroImage: media.sunsetDuneCampfire,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride", "sunset-tea"],
-    relatedGuideSlugs: ["timlalin-trip-prices", "quad-and-sandboarding-timlalin", "timlalin-dunes-day-itinerary"],
+    relatedGuideSlugs: ["timlalin-dunes-day-itinerary", "timlalin-dunes-tickets-booking", "how-to-book-a-timlalin-trip"],
     published: true,
   },
   {
@@ -156,7 +112,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "Which activities to choose",
         paragraphs: [
-          "First-timers often pick [quad biking](/activities/quad-biking-timlalin) or [sandboarding](/activities/sandboarding-timlalin). Families lean toward [camel rides](/activities/camel-ride) and [sunset tea](/activities/sunset-tea). Browse the full list on [Timlalin dunes activities](/travel-guide/timlalin-dunes-activities).",
+          "First-timers often pick [quad biking](/activities/quad-biking-timlalin) or [sandboarding](/activities/sandboarding-timlalin). Families lean toward [camel rides](/activities/camel-ride) and [sunset tea](/activities/sunset-tea). Browse the full list of [Timlalin activities](/activities), or save by choosing one of the [Timlalin packages](/packages).",
         ],
       },
       {
@@ -180,8 +136,9 @@ export const seoClusterGuides: Guide[] = [
     ],
     heroImage: media.quadOceanView,
     publishedAt: "2026-11-14",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "sunset-tea"],
-    relatedGuideSlugs: ["how-to-get-to-timlalin-dunes-from-agadir", "timlalin-dunes-day-itinerary", "timlalin-trip-packages"],
+    relatedGuideSlugs: ["how-to-get-to-timlalin-dunes-from-agadir", "timlalin-dunes-day-itinerary", "timlalin-trip-prices"],
     published: true,
   },
   {
@@ -337,7 +294,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "Quad tickets and combo tickets",
         paragraphs: [
-          "Searches for Timlalin dunes quad tickets or quad sandboarding tickets still follow the same process — enquire for a shared slot rather than buying a barcode online. See [quad biking at Timlalin](/activities/quad-biking-timlalin) and [quad and sandboarding](/travel-guide/quad-and-sandboarding-timlalin).",
+          "Searches for Timlalin dunes quad tickets or quad sandboarding tickets still follow the same process — enquire for a shared slot rather than buying a barcode online. See [quad biking at Timlalin](/activities/quad-biking-timlalin) and the [quad and sandboarding package](/packages/quad-and-sandboarding).",
         ],
       },
     ],
@@ -355,26 +312,47 @@ export const seoClusterGuides: Guide[] = [
     ],
     heroImage: media.quadHelmets,
     publishedAt: "2026-11-14",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "camel-ride"],
-    relatedGuideSlugs: ["how-to-book-a-timlalin-trip", "timlalin-trip-prices", "quad-and-sandboarding-timlalin"],
+    relatedGuideSlugs: ["how-to-book-a-timlalin-trip", "timlalin-trip-prices", "quad-or-buggy-timlalin"],
     published: true,
   },
   {
     slug: "le-petit-train-agadir",
-    title: "Le Petit Train Agadir: Beach Loop + Timlalin Day Ideas",
-    metaTitle: "Le Petit Train Agadir Guide",
+    title: "Le Petit Train Agadir: Route, Stops, Timetable and Price",
+    metaTitle: "Petit Train Agadir: Route, Timetable & Price",
     metaDescription:
-      "Le Petit Train Agadir is a tourist road train along the beachfront. How the petit train fits a city morning, then a Timlalin Dunes afternoon north of Agadir.",
+      "Le Petit Train Agadir, the tourist train on Boulevard du 20 Août: where it stops, how long the loop takes, reported hours and prices, and what to check first.",
     category: "planning",
     excerpt:
-      "Le Petit Train Agadir — easy beachfront loop, then north to the Timlalin Dunes.",
+      "Where to catch the Agadir tourist train, how long the loop takes and what visitors report about hours and prices.",
     intro:
       "Le Petit Train Agadir (Le Petit Train d’Agadir) is a road-based sightseeing train that loops past the beach promenade, resorts and central tourist streets. It is a light, family-friendly way to see the city before or after a coastal outing to the Timlalin Dunes near Tamri.",
     sections: [
       {
         heading: "What Le Petit Train is",
         paragraphs: [
-          "It is not a railway to the dunes. The train runs a short circuit in Agadir — commonly linked to Boulevard du 20 Août near the beach area — so visitors can hop between seafront stops without navigating the whole city on foot. Schedules and fares are sold on site and can change, so confirm when you board.",
+          "It is a small road train, not a railway. It runs a circuit through the tourist part of Agadir: the seafront, the hotel streets and part of the town centre. It does not go to the Timlalin Dunes.",
+        ],
+      },
+      {
+        heading: "Where it leaves from and the route",
+        paragraphs: [
+          "Map listings place the stop on Boulevard du 20 Août, opposite the beach and close to the Vallée des Oiseaux (Valley of the Birds). From there the train makes a loop and comes back to the same area. Published descriptions give the loop as about 40 minutes, within a range of 30 to 50 depending on traffic.",
+          "We have not found an official route map or PDF of the stops. If you want to get off somewhere in particular, ask the driver before you board.",
+        ],
+      },
+      {
+        heading: "Timetable and ticket price",
+        paragraphs: [
+          "We do not run the train, and there is no official timetable online that we can point you to. Listings and visitor reports disagree, so use these as a rough guide and check at the stop:",
+        ],
+        list: [
+          "Days: listed as running every day",
+          "Hours: one listing says 9:15 am to 11 pm, another 10 am to midnight",
+          "Frequency: reports range from every 20 minutes to about once an hour",
+          "Price: a 2019 visitor paid 18 MAD; a more recent guide says about 50 MAD per adult, with a reduced fare for children",
+          "Payment: cash to the attendant when you board",
         ],
       },
       {
@@ -401,6 +379,15 @@ export const seoClusterGuides: Guide[] = [
     ],
     faqs: [
       {
+        question: "Where does the Agadir tourist train start?",
+        answer:
+          "The stop is on Boulevard du 20 Août, opposite the beach near the Vallée des Oiseaux. The train makes a loop and returns to the same area.",
+      },
+      {
+        question: "How long is the Petit Train ride in Agadir?",
+        answer: "About 40 minutes for the full loop. Published descriptions range from 30 to 50 minutes depending on traffic.",
+      },
+      {
         question: "Does Le Petit Train go to Timlalin Dunes?",
         answer:
           "No. Le Petit Train is an Agadir city sightseeing loop. Timlalin is about an hour north near Tamri and needs a separate transfer or tour.",
@@ -413,69 +400,9 @@ export const seoClusterGuides: Guide[] = [
     ],
     heroImage: media.sunsetTea,
     publishedAt: "2026-11-14",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["sandboarding-timlalin", "camel-ride", "sunset-tea"],
     relatedGuideSlugs: ["things-to-do-near-agadir", "timlalin-dunes-tour-from-agadir", "timlalin-dunes-with-kids"],
-    published: true,
-  },
-  {
-    slug: "timlalin-dunes-activities",
-    title: "Timlalin Dunes Activities: Full List near Agadir",
-    metaTitle: "Timlalin Dunes Activities List",
-    metaDescription:
-      "Timlalin dunes activities near Agadir: sandboarding, quad, buggy, camel, canyon, sunset tea and dinner. Compare options and pick the right mix for your day.",
-    category: "activities",
-    excerpt:
-      "Timlalin dunes activities in one menu — match energy levels to the right experience.",
-    intro:
-      "Timlalin dunes activities range from high-adrenaline rides to quiet tea on the crest. Everything happens on the coastal dunes near Tamri, with Atlantic views. Use this page as the activities menu; each item links to its booking page with inclusions and, where published, starting prices.",
-    sections: [
-      {
-        heading: "Active options",
-        list: [
-          "[Sandboarding](/activities/sandboarding-timlalin) — from €10, board provided",
-          "[Quad biking](/activities/quad-biking-timlalin) — from €25, about one hour guided",
-          "[Buggy adventure](/activities/buggy-adventure) — side-by-side ride, price on enquiry",
-        ],
-        image: media.sandboardingYoungRider,
-      },
-      {
-        heading: "Slower and scenic",
-        list: [
-          "[Camel ride](/activities/camel-ride) — from €20",
-          "[Sunset tea](/activities/sunset-tea) — mint tea on the dunes",
-          "[Moroccan dinner](/activities/moroccan-dinner) — evening meal in camp style",
-          "[Canyon tour](/activities/canyon-tour) — from €10, sandstone walk",
-        ],
-      },
-      {
-        heading: "How to choose",
-        paragraphs: [
-          "If you are unsure, start with [choosing a desert activity](/travel-guide/choosing-a-desert-activity) or [quad or buggy](/travel-guide/quad-or-buggy-timlalin). Families may prefer our [kids guide](/travel-guide/timlalin-dunes-with-kids).",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "What are the best Timlalin dunes activities for beginners?",
-        answer:
-          "Sandboarding, camel rides and sunset tea are beginner-friendly. Quad and buggy include a safety briefing for first-timers.",
-      },
-      {
-        question: "Can I do several Timlalin activities in one day?",
-        answer:
-          "Yes. Combos such as quad plus sandboarding are common. See Timlalin trip packages for ideas.",
-      },
-    ],
-    heroImage: media.buggy,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: [
-      "sandboarding-timlalin",
-      "quad-biking-timlalin",
-      "buggy-adventure",
-      "camel-ride",
-      "canyon-tour",
-    ],
-    relatedGuideSlugs: ["choosing-a-desert-activity", "timlalin-trip-packages", "quad-or-buggy-timlalin"],
     published: true,
   },
   {
@@ -532,59 +459,6 @@ export const seoClusterGuides: Guide[] = [
     published: true,
   },
   {
-    slug: "quad-and-sandboarding-timlalin",
-    title: "Quad Biking and Sandboarding at Timlalin: The Classic Combo",
-    metaTitle: "Quad & Sandboarding Combo at Timlalin",
-    metaDescription:
-      "Quad biking and sandboarding at the Timlalin Dunes in one outing near Agadir: how the combo works, from €25 and €10, the best order and how to book both.",
-    category: "activities",
-    excerpt:
-      "Timlalin dunes quad sandboarding — ride the tracks, then slide the slopes in one outing.",
-    intro:
-      "Quad biking and sandboarding are the classic Timlalin combo: quads cover distance across the coastal dunes; sandboarding uses the steep faces you have just explored. Book them as one outing so timing stays clean.",
-    sections: [
-      {
-        heading: "Suggested order",
-        paragraphs: [
-          "Most groups ride first. After the [quad](/activities/quad-biking-timlalin) briefing and about an hour on the tracks, you switch to [sandboarding](/activities/sandboarding-timlalin) while legs are warm. Reverse the order if you prefer to board in cooler morning sand.",
-        ],
-        image: media.sandboarding,
-      },
-      {
-        heading: "Starting prices",
-        list: [
-          "Quad biking from €25 per person",
-          "Sandboarding from €10 per person (board included)",
-          "Shared package total confirmed when you enquire",
-          "Hotel pickup added if required",
-        ],
-      },
-      {
-        heading: "Who the combo suits",
-        paragraphs: [
-          "Active travellers, couples and teens usually love it. Younger children may prefer camel or watching from the crest — see our [family guide](/travel-guide/timlalin-dunes-with-kids).",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How long does quad and sandboarding take at Timlalin?",
-        answer:
-          "Plan a few hours including briefing, the quad ride, sandboarding runs and short breaks. Add transfer time from Agadir or Taghazout.",
-      },
-      {
-        question: "Do I need experience for the combo?",
-        answer:
-          "No. Both activities include guidance for beginners. Mention any concerns in your enquiry.",
-      },
-    ],
-    heroImage: media.quadBiking,
-    publishedAt: "2026-11-14",
-    relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "buggy-adventure"],
-    relatedGuideSlugs: ["timlalin-trip-packages", "quad-or-buggy-timlalin", "sandboarding-for-beginners"],
-    published: true,
-  },
-  {
     slug: "how-to-book-a-timlalin-trip",
     title: "How to Book a Timlalin Trip with TimlalinTrip",
     metaTitle: "How to Book a Timlalin Trip",
@@ -599,7 +473,7 @@ export const seoClusterGuides: Guide[] = [
       {
         heading: "1. Pick your activities",
         paragraphs: [
-          "Browse [activities](/activities) or start from [Timlalin dunes activities](/travel-guide/timlalin-dunes-activities). Note any combo ideas from [packages](/travel-guide/timlalin-trip-packages).",
+          "Browse the [activities](/activities), or start from one of the [packages](/packages) if you want two or more in the same visit.",
         ],
       },
       {
@@ -630,6 +504,7 @@ export const seoClusterGuides: Guide[] = [
     ],
     heroImage: media.moroccanDinner,
     publishedAt: "2026-11-14",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["quad-biking-timlalin", "sandboarding-timlalin", "sunset-tea"],
     relatedGuideSlugs: ["timlalin-dunes-tickets-booking", "timlalin-trip-prices", "timlalin-dunes-tour-from-agadir"],
     published: true,

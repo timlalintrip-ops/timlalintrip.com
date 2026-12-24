@@ -5,6 +5,7 @@ import { DestinationIntro } from "@/components/home/DestinationIntro";
 import { DestinationsSection } from "@/components/home/DestinationsSection";
 import { GalleryPreview } from "@/components/home/GalleryPreview";
 import { Hero } from "@/components/home/Hero";
+import { PackagesSection } from "@/components/home/PackagesSection";
 import { WhyChoose } from "@/components/home/WhyChoose";
 import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -29,6 +30,7 @@ export default function HomePage() {
       />
       <Hero />
       <ActivitiesSection />
+      <PackagesSection />
       <DestinationsSection />
       <WhyChoose />
       <ReviewsSection

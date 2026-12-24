@@ -54,10 +54,12 @@ export type Activity = {
 export const dunesMeetingPoint =
   "Timlalin Dunes, near Tamri — about 60 km north of Agadir on the N1 coastal road";
 const meetingPoint = dunesMeetingPoint;
-const hotelPickup = "Hotel pickup from Agadir, Taghazout or Imsouane available as an extra — tell us where you are staying";
+export const dunesHotelPickup =
+  "Hotel pickup from Agadir, Taghazout or Imsouane available as an extra — tell us where you are staying";
+const hotelPickup = dunesHotelPickup;
 const dayTripPickup =
   "Hotel pickup from Agadir, Taghazout, Tamraght or Anza can be arranged — tell us where you are staying when you enquire";
-const payOnArrival = "No advance payment: you pay on arrival. Send an enquiry or message us on WhatsApp, and we confirm availability.";
+export const payOnArrival = "No advance payment: you pay on arrival. Send an enquiry or message us on WhatsApp, and we confirm availability.";
 
 /** Short pointer to the directions guides — full route copy lives on those pages. */
 const gettingThereFaq: Faq = {
@@ -161,7 +163,7 @@ const activities: Activity[] = [
       "Many quad tours around Agadir run on dusty tracks or flat ground. Timlalin offers real dunes instead: golden sand, rolling ridges and ocean panoramas, which makes the ride as scenic as it is exciting.",
       "Your local guide gives a full briefing before departure, lets you practise briefly, then rides with the group and adapts the pace to beginners and more confident riders. There is no online ticket gate: you reserve a slot by enquiry and pay on arrival.",
       "Riding on sand is different from riding on a road: it shifts under the wheels and slows you down in softer patches. Keep a steady throttle rather than accelerating and braking sharply, look ahead rather than at the front wheels, and follow the line chosen by your guide.",
-      "Quad Timlalin pairs well with [sandboarding](/activities/sandboarding-timlalin) or a [Timlalin Canyon](/activities/canyon-tour) tour, and the evening can finish with mint tea on the dunes at sunset.",
+      "Quad Timlalin pairs well with sandboarding: the [quad and sandboarding package](/packages/quad-and-sandboarding) starts from €30 per person. Add a camel ride and [Timlalin Canyon](/activities/canyon-tour) with the [four-activity package](/packages/quad-camel-sandboarding-canyon) from €45.",
     ],
     expectations: [
       {
@@ -241,7 +243,7 @@ const activities: Activity[] = [
       gettingThereFaq,
     ],
     relatedSlugs: ["buggy-adventure", "sandboarding-timlalin", "canyon-tour"],
-    relatedGuideSlugs: ["quad-and-sandboarding-timlalin", "quad-or-buggy-timlalin", "staying-safe-on-the-dunes"],
+    relatedGuideSlugs: ["quad-or-buggy-timlalin", "timlalin-trip-prices", "staying-safe-on-the-dunes"],
     published: true,
   },
   {
@@ -359,7 +361,7 @@ const activities: Activity[] = [
     shortName: "Canyon Tour",
     summary:
       "A guided 35–50 minute walk through dramatic rock formations and hidden canyon paths near Tamri.",
-    metaTitle: "Timlalin Canyon (Tamri): Guided Walk from €10",
+    metaTitle: "Timlalin Canyon Agadir: Guided Tour from €10",
     metaDescription:
       "Walk the sandstone Timlalin Canyon near Tamri with a local guide: narrow passages, layered rock, 35–50 min from €10. Hotel pickup available, pay on arrival.",
     intro:
@@ -677,8 +679,13 @@ export function getActivitiesHubFaqs(): Faq[] {
         timed.length > 0
           ? `Published durations: ${joinEnglishList(timed)}. Those experiences combine easily in one visit.`
           : "Activities can be combined in one visit.",
-        "[Sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) show a half day, a sunset afternoon and a full day with dinner.",
+        "[Timlalin packages](/packages) combine two to six experiences from €30 per person, and the [sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) show how a half day or a full day runs.",
       ].join(" "),
+    },
+    {
+      question: "What are the best Timlalin activities for beginners?",
+      answer:
+        "Sandboarding, the camel ride and sunset tea need no experience at all. Quad and buggy rides start with a safety briefing for first-timers. If you cannot decide, [compare the activities](/travel-guide/choosing-a-desert-activity) by pace and energy.",
     },
   ];
 }

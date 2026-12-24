@@ -197,7 +197,7 @@ export const experienceGuides: Guide[] = [
       {
         heading: "A suggested family plan",
         paragraphs: [
-          "Arrive in the late afternoon, start with sandboarding while energy levels are high, continue with a camel ride and finish with [sunset tea](/activities/sunset-tea) — children usually enjoy the sweet mint tea too. Our [sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) offer more ideas, and our [packing list](/travel-guide/what-to-pack-timlalin-dunes) covers the essentials.",
+          "Arrive in the late afternoon, start with sandboarding while energy levels are high, continue with a camel ride and finish with [sunset tea](/activities/sunset-tea) — children usually enjoy the sweet mint tea too. The [camel, sandboarding and sunset tea package](/packages/camel-sandboarding-sunset-tea) is exactly this plan, from €30 per person. Our [sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) offer more ideas, and our [packing list](/travel-guide/what-to-pack-timlalin-dunes) covers the essentials.",
         ],
       },
     ],
@@ -215,6 +215,7 @@ export const experienceGuides: Guide[] = [
     ],
     heroImage: media.sandboardingYoungRider,
     publishedAt: "2026-10-12",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["sandboarding-timlalin", "camel-ride", "buggy-adventure"],
     relatedGuideSlugs: ["sandboarding-for-beginners", "your-first-camel-ride"],
     published: true,
@@ -241,7 +242,7 @@ export const experienceGuides: Guide[] = [
       {
         heading: "Dinner under the stars",
         paragraphs: [
-          "Continue the evening with a [Moroccan dinner in the dunes](/activities/moroccan-dinner): traditional dishes, lanterns and the desert sky above. It is an unforgettable setting for an anniversary, a honeymoon or simply a special night. Mention the occasion in your enquiry so we can help you make it memorable.",
+          "Continue the evening with a [Moroccan dinner in the dunes](/activities/moroccan-dinner): traditional dishes, lanterns and the desert sky above. It is an unforgettable setting for an anniversary, a honeymoon or simply a special night. Mention the occasion in your enquiry so we can help you make it memorable. If you want the whole day together, the [full day with dinner package](/packages/full-day-with-dinner) adds the quad, canyon, sandboarding, camel ride and sunset tea before it.",
         ],
       },
       {
@@ -287,6 +288,7 @@ export const experienceGuides: Guide[] = [
     ],
     heroImage: media.moroccanDinner,
     publishedAt: "2026-10-12",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["sunset-tea", "moroccan-dinner", "buggy-adventure"],
     relatedGuideSlugs: ["watching-the-sunset-at-timlalin-dunes", "moroccan-dinner-in-the-dunes"],
     published: true,

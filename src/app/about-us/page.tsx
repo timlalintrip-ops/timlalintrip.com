@@ -45,9 +45,9 @@ export default function AboutPage() {
               honest descriptions and a simple enquiry process.
             </p>
             <p>
-              Rather than publishing fixed packages, we start with a conversation. You tell us what you would like to do,
-              when and with whom, and we reply with the details that apply to your date — so there are no surprises on
-              the day.
+              Every booking starts with a conversation. Pick a single activity or one of our packages, tell us when you
+              are coming and with whom, and we reply with the details that apply to your date, so there are no surprises
+              on the day.
             </p>
             {aboutContent.story.map((paragraph) => (
               <p key={paragraph.slice(0, 32)}>{paragraph}</p>

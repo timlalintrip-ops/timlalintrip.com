@@ -1,5 +1,7 @@
-import type { Activity } from "@/content/activities";
+import { getActivityPath, type Activity } from "@/content/activities";
 import { stripRichText, type Guide } from "@/content/guides";
+import { getPackageActivities, getPackagePath, type TripPackage } from "@/content/packages";
+import { fromPriceAmount } from "./format";
 import { getGoogleBusiness } from "./google-business";
 import { absoluteUrl, siteConfig } from "./site-config";
 
@@ -71,6 +73,7 @@ type TripSchemaInput = {
   metaDescription: string;
   heroImage: { src?: string };
   kind?: "dunes" | "day-trip";
+  practical?: { price?: string };
 };
 
 /**
@@ -78,15 +81,15 @@ type TripSchemaInput = {
  * minimum price. Anything else (no price, "on request") emits no Offer.
  */
 export function fromPriceOffer(price: string | undefined, url: string): JsonLdObject | undefined {
-  const match = price?.match(/^From €(\d+(?:\.\d+)?) per person$/);
-  if (!match) return undefined;
+  const minPrice = fromPriceAmount(price);
+  if (minPrice === undefined) return undefined;
   return {
     "@type": "Offer",
     url,
     priceCurrency: "EUR",
     priceSpecification: {
       "@type": "UnitPriceSpecification",
-      minPrice: Number(match[1]),
+      minPrice,
       priceCurrency: "EUR",
       unitText: "per person",
     },
@@ -96,7 +99,7 @@ export function fromPriceOffer(price: string | undefined, url: string): JsonLdOb
 /** Bookable activity or day trip. */
 export function touristTripSchema(trip: Activity | TripSchemaInput, path: string): JsonLdObject {
   const isDunesActivity = trip.kind !== "day-trip";
-  const offer = "practical" in trip ? fromPriceOffer(trip.practical?.price, absoluteUrl(path)) : undefined;
+  const offer = fromPriceOffer(trip.practical?.price, absoluteUrl(path));
   return {
     "@type": "TouristTrip",
     name: trip.name,
@@ -106,6 +109,18 @@ export function touristTripSchema(trip: Activity | TripSchemaInput, path: string
     provider: { "@id": organizationId },
     ...(isDunesActivity ? { itinerary: { "@id": attractionId } } : {}),
     ...(offer ? { offers: offer } : {}),
+  };
+}
+
+/** A package: one trip with its own price, made of the activities it includes. */
+export function packageTripSchema(item: TripPackage): JsonLdObject {
+  return {
+    ...touristTripSchema(item, getPackagePath(item)),
+    subTrip: getPackageActivities(item).map((activity) => ({
+      "@type": "TouristTrip",
+      name: activity.name,
+      url: absoluteUrl(getActivityPath(activity)),
+    })),
   };
 }
 

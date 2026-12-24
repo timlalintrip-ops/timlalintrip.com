@@ -5,6 +5,7 @@ import { getActivitiesHubFaqs, getActivityPath, getPublishedActivities } from "@
 import { getDestinationPath, getPublishedDestinations } from "@/content/destinations";
 import { getGuidePath, getPublishedGuides, parseRichText, stripRichText } from "@/content/guides";
 import { destinationContent } from "@/content/home";
+import { getPackagePath, getPublishedPackages, packagesHubFaqs } from "@/content/packages";
 import { legalReview } from "@/content/legal";
 import { staticPageSeo } from "@/content/static-pages";
 import { keywordLandingPages } from "@/lib/keyword-map";
@@ -14,11 +15,13 @@ import {
   faqSchema,
   jsonLdGraph,
   organizationSchema,
+  packageTripSchema,
   touristAttractionSchema,
   touristTripSchema,
 } from "@/lib/structured-data";
 
 const activities = getPublishedActivities();
+const packages = getPublishedPackages();
 const destinations = getPublishedDestinations();
 const guides = getPublishedGuides();
 const sitemapEntries = sitemap();
@@ -87,6 +90,9 @@ describe("sitemap and robots", () => {
     for (const activity of activities) {
       expect(sitemapUrls).toContain(absoluteUrl(getActivityPath(activity)));
     }
+    for (const item of packages) {
+      expect(sitemapUrls).toContain(absoluteUrl(getPackagePath(item)));
+    }
     for (const guide of guides) {
       expect(sitemapUrls).toContain(absoluteUrl(getGuidePath(guide)));
     }
@@ -110,6 +116,7 @@ describe("metadata inventory", () => {
     const titles = [
       ...Object.values(staticPageSeo).map((page) => page.title),
       ...activities.map((activity) => activity.metaTitle),
+      ...packages.map((item) => item.metaTitle),
       ...destinations.map((destination) => destination.metaTitle),
       ...guides.map((guide) => guide.metaTitle),
     ];
@@ -127,6 +134,7 @@ describe("internal links used for SEO hubs", () => {
     const known = new Set([
       "/",
       "/activities",
+      "/packages",
       "/destinations",
       "/about-us",
       "/travel-guide",
@@ -134,6 +142,7 @@ describe("internal links used for SEO hubs", () => {
       "/gallery",
       "/contact",
       ...activities.map(getActivityPath),
+      ...packages.map(getPackagePath),
       ...destinations.map(getDestinationPath),
       ...guides.map(getGuidePath),
     ]);
@@ -144,7 +153,7 @@ describe("internal links used for SEO hubs", () => {
     for (const paragraph of destinationContent.paragraphs) {
       for (const href of linksIn(paragraph)) expect(known, href).toContain(href);
     }
-    for (const faq of getActivitiesHubFaqs()) {
+    for (const faq of [...getActivitiesHubFaqs(), ...packagesHubFaqs]) {
       for (const href of linksIn(faq.answer)) expect(known, href).toContain(href);
     }
   });
@@ -181,6 +190,15 @@ describe("structured data", () => {
     expect(trip.review).toBeUndefined();
     expect(organizationSchema().address).toBeUndefined();
     expect(touristAttractionSchema().description).not.toBe(siteConfig.description);
+  });
+
+  it("describes packages as one trip with its price and the activities it includes", () => {
+    for (const item of packages) {
+      const trip = packageTripSchema(item);
+      expect(trip.url).toBe(absoluteUrl(getPackagePath(item)));
+      expect(trip.offers, item.slug).toMatchObject({ "@type": "Offer", priceCurrency: "EUR" });
+      expect(trip.subTrip).toHaveLength(item.activitySlugs.length);
+    }
   });
 
   it("does not attach the Timlalin itinerary to day-trip activities", () => {

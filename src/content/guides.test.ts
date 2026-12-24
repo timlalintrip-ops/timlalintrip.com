@@ -1,12 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { getActivityBySlug, getActivityPath, getPublishedActivities } from "./activities";
 import { getDestinationPath, getPublishedDestinations } from "./destinations";
+import { getPackagePath, getPublishedPackages } from "./packages";
 import { getGuideBySlug, getGuidePath, getPublishedGuides, parseRichText } from "./guides";
 
 const guides = getPublishedGuides();
 const staticPaths = new Set([
   "/",
   "/activities",
+  "/packages",
   "/destinations",
   "/about-us",
   "/travel-guide",
@@ -17,6 +19,7 @@ const staticPaths = new Set([
 const knownPaths = new Set([
   ...staticPaths,
   ...getPublishedActivities().map(getActivityPath),
+  ...getPublishedPackages().map(getPackagePath),
   ...getPublishedDestinations().map(getDestinationPath),
   ...guides.map(getGuidePath),
 ]);

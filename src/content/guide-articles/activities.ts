@@ -42,7 +42,7 @@ export const activityGuides: Guide[] = [
       {
         heading: "Combining activities",
         paragraphs: [
-          "Many visitors like to mix energy levels: an active session on a board or quad, followed by a slower camel ride, then mint tea as the sun goes down. Our [sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) show how. When you send an enquiry, mention which activities interest you and who is in your group, and the details can be planned around you.",
+          "Many visitors like to mix energy levels: an active session on a board or quad, followed by a slower camel ride, then mint tea as the sun goes down. Our [Timlalin packages](/packages) are built that way and cost less than booking each activity alone; the [sample itineraries](/travel-guide/timlalin-dunes-day-itinerary) show how a day fits together. When you send an enquiry, mention which activities interest you and who is in your group, and the details can be planned around you.",
         ],
       },
       {
@@ -70,7 +70,7 @@ export const activityGuides: Guide[] = [
     ],
     heroImage: media.quadGroupLineup,
     publishedAt: "2026-10-10",
-    updatedAt: "2026-10-12",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["sandboarding-timlalin", "quad-biking-timlalin", "buggy-adventure", "camel-ride"],
     relatedGuideSlugs: ["quad-or-buggy-timlalin", "timlalin-dunes-day-itinerary"],
     published: true,
@@ -309,7 +309,7 @@ export const activityGuides: Guide[] = [
   {
     slug: "exploring-the-timlalin-canyon",
     title: "Timlalin Canyon: Hidden Sandstone Walk near Tamri",
-    metaTitle: "Timlalin Canyon Walk: What to Expect",
+    metaTitle: "Timlalin Canyon: Photos & What to Expect",
     metaDescription:
       "What the Timlalin Canyon walk near Tamri is like: sculpted sandstone walls, narrow passages, 35–50 minutes with a guide, what to wear and when to go.",
     category: "activities",
@@ -334,6 +334,7 @@ export const activityGuides: Guide[] = [
           "Plenty of stops for photos",
           "A local guide who adapts the pace to the group",
         ],
+        image: media.canyonGroup,
       },
       {
         heading: "A photographer's favourite",
@@ -354,7 +355,7 @@ export const activityGuides: Guide[] = [
       {
         heading: "Combine it with the dunes",
         paragraphs: [
-          "The [canyon tour](/activities/canyon-tour) starts from €10 per person and combines naturally with a [quad ride](/activities/quad-biking-timlalin) or a [buggy tour](/activities/buggy-adventure) for a day that shows both faces of Timlalin: golden sand and sculpted stone. The coast around Tamri is also home to the rare [northern bald ibis](/travel-guide/tamri-and-the-northern-bald-ibis).",
+          "The [canyon tour](/activities/canyon-tour) starts from €10 per person and combines naturally with a [quad ride](/activities/quad-biking-timlalin) or a [buggy tour](/activities/buggy-adventure) for a day that shows both faces of Timlalin: golden sand and sculpted stone. The [quad, camel, sandboarding and canyon package](/packages/quad-camel-sandboarding-canyon) puts all four in one visit from €45 per person. The coast around Tamri is also home to the rare [northern bald ibis](/travel-guide/tamri-and-the-northern-bald-ibis).",
         ],
       },
     ],
@@ -371,6 +372,7 @@ export const activityGuides: Guide[] = [
     ],
     heroImage: media.canyonVisitor,
     publishedAt: "2026-10-12",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["canyon-tour", "quad-biking-timlalin", "buggy-adventure"],
     relatedGuideSlugs: ["tamri-and-the-northern-bald-ibis", "photography-tips-timlalin-dunes"],
     published: true,

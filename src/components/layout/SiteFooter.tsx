@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { dunesMeetingPoint, getActivityPath, getPublishedActivities } from "@/content/activities";
+import { getPackagePath, getPublishedPackages } from "@/content/packages";
 import { getGoogleBusiness } from "@/lib/google-business";
 import {
   footerNavigation,
@@ -133,6 +134,10 @@ export function SiteFooter() {
     label: activity.shortName,
     href: getActivityPath(activity),
   }));
+  const packageLinks: NavItem[] = getPublishedPackages().map((item) => ({
+    label: item.shortName,
+    href: getPackagePath(item),
+  }));
 
   return (
     <footer className="grain bg-charcoal text-white">
@@ -149,7 +154,10 @@ export function SiteFooter() {
           </div>
           <FooterColumn title="Explore" items={footerNavigation} />
           <FooterColumn title="Activities" items={activityLinks} />
-          <FooterColumn title="Plan a trip" items={planningNavigation} />
+          <div className="space-y-12">
+            <FooterColumn title="Packages" items={packageLinks} />
+            <FooterColumn title="Plan a trip" items={planningNavigation} />
+          </div>
           <div className="space-y-12">
             <ContactColumn />
             <FooterColumn title="Legal" items={legalNavigation} />

@@ -258,6 +258,7 @@ export const planningGuides: Guide[] = [
           "[Quad biking](/activities/quad-biking-timlalin): around one hour across the dunes with ocean viewpoints",
           "[Sandboarding](/activities/sandboarding-timlalin): as many runs as your legs allow on the steep dune faces",
           "Late morning: return to your accommodation, sandy and happy",
+          "Book it as one: the [quad and sandboarding package](/packages/quad-and-sandboarding) starts from €30 per person",
         ],
         image: media.quadGroupLineup,
       },
@@ -285,6 +286,7 @@ export const planningGuides: Guide[] = [
           "Afternoon: canyon tour, then a camel ride",
           "Sunset: mint tea on the crest of a dune",
           "Evening: [Moroccan dinner in the dunes](/activities/moroccan-dinner) before the drive home",
+          "Book it as one: the [full day with dinner package](/packages/full-day-with-dinner) starts from €70 per person",
         ],
         image: media.dinnerCampfire,
       },
@@ -302,7 +304,7 @@ export const planningGuides: Guide[] = [
         heading: "Tips for combining activities",
         paragraphs: [
           "Alternate energy levels: a physical activity followed by a calm one keeps everyone happy, especially in mixed groups. Leave a little slack between activities for photos, water breaks and simply enjoying the view.",
-          "When you [send your enquiry](/book-now), list every activity you are interested in, the number of people and their ages. We then propose an order and timing that works for your group and the time of sunset on your date.",
+          "Our [Timlalin packages](/packages) already combine the activities that fit together, at one price per person. For anything else, when you [send your enquiry](/book-now), list every activity you are interested in, the number of people and their ages. We then propose an order and timing that works for your group and the time of sunset on your date.",
         ],
       },
     ],
@@ -320,7 +322,7 @@ export const planningGuides: Guide[] = [
     ],
     heroImage: media.quadTwoRiders,
     publishedAt: "2026-10-12",
-    updatedAt: "2026-10-21",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["quad-biking-timlalin", "camel-ride", "moroccan-dinner"],
     relatedGuideSlugs: [
       "choosing-a-desert-activity",
@@ -423,12 +425,12 @@ export const planningGuides: Guide[] = [
       {
         question: "What can I do near Agadir in one day?",
         answer:
-          "A popular day combines quad biking or sandboarding at Timlalin in the morning, a stop in Taghazout for lunch, and a camel ride with sunset tea in the late afternoon. Paradise Valley, Crocoparc or Souss-Massa also work as half-day outings.",
+          "A popular day combines quad biking or sandboarding at Timlalin in the morning, a stop in Taghazout for lunch, and a camel ride with sunset tea in the late afternoon. The [Timlalin packages](/packages) cover the dune part from €30 per person. Paradise Valley, Crocoparc or Souss-Massa also work as half-day outings.",
       },
     ],
     heroImage: media.quadDuneTop,
     publishedAt: "2026-10-12",
-    updatedAt: "2026-11-07",
+    updatedAt: "2026-12-24",
     relatedActivitySlugs: ["quad-biking-timlalin", "camel-ride", "horse-riding-agadir", "sunset-tea"],
     relatedGuideSlugs: ["timlalin-dunes-day-itinerary", "how-to-get-to-timlalin-dunes-from-agadir"],
     published: true,

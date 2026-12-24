@@ -6,7 +6,12 @@ import { submitBookingEnquiry, type BookingFormState, type BookingFormValues } f
 import { MailIcon, WhatsAppIcon } from "@/components/ui/icons";
 import type { BookingField, FieldErrors } from "@/lib/validation";
 
-export type ActivityOption = { value: string; label: string };
+export type ActivityOption = {
+  value: string;
+  label: string;
+  /** Options sharing a group are listed under one heading in the select. */
+  group?: string;
+};
 
 type BookingFormProps = {
   activityOptions: ActivityOption[];
@@ -30,7 +35,7 @@ const fieldOrder: BookingField[] = ["fullName", "email", "activity", "preferredD
 const fieldLabels: Record<BookingField, string> = {
   fullName: "Full name",
   email: "Email",
-  activity: "Activity",
+  activity: "Activity or package",
   preferredDate: "Preferred date",
   participants: "Number of participants",
   message: "Message",
@@ -59,6 +64,17 @@ function buildWhatsAppMessage(form: HTMLFormElement, activityOptions: ActivityOp
   const message = read("message");
   if (message) lines.push("", message);
   return lines.join("\n");
+}
+
+/** Consecutive options with the same group, in their original order. */
+function groupOptions(options: ActivityOption[]): { group?: string; options: ActivityOption[] }[] {
+  const groups: { group?: string; options: ActivityOption[] }[] = [];
+  for (const option of options) {
+    const last = groups.at(-1);
+    if (last && last.group === option.group) last.options.push(option);
+    else groups.push({ group: option.group, options: [option] });
+  }
+  return groups;
 }
 
 function todayIso(): string {
@@ -285,7 +301,7 @@ export function BookingForm({
           </Field>
         </div>
 
-        <Field id="activity" label="Activity" error={errors.activity}>
+        <Field id="activity" label="Activity or package" error={errors.activity}>
           {(describedBy) => (
             <select
               id="activity"
@@ -297,13 +313,22 @@ export function BookingForm({
               className={`${inputClasses} appearance-none bg-[url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2020%2020'%3E%3Cpath%20d='m5%208%205%205%205-5'%20fill='none'%20stroke='%23111719'%20stroke-width='1.6'/%3E%3C/svg%3E")] bg-[length:1.25rem] bg-[position:right_1rem_center] bg-no-repeat pr-12`}
             >
               <option value="" disabled>
-                Choose an activity
+                Choose an activity or package
               </option>
-              {activityOptions.map((option) => (
-                <option key={option.value} value={option.value}>
-                  {option.label}
-                </option>
-              ))}
+              {groupOptions(activityOptions).map(({ group, options }) => {
+                const items = options.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ));
+                return group ? (
+                  <optgroup key={group} label={group}>
+                    {items}
+                  </optgroup>
+                ) : (
+                  items
+                );
+              })}
             </select>
           )}
         </Field>

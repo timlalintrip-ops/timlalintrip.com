@@ -1,4 +1,5 @@
 import { getPublishedActivities } from "@/content/activities";
+import { getPackageBySlug } from "@/content/packages";
 import { getPublishedDestinations } from "@/content/destinations";
 
 export const GENERAL_ENQUIRY = "not-sure";
@@ -18,7 +19,7 @@ export type BookingField = "fullName" | "email" | "activity" | "preferredDate" |
 export type BookingEnquiry = {
   fullName: string;
   email: string;
-  /** An activity slug, or GENERAL_ENQUIRY. */
+  /** An activity, package or destination slug, or GENERAL_ENQUIRY. */
   activity: string;
   /** YYYY-MM-DD */
   preferredDate: string;
@@ -54,6 +55,7 @@ export function isValidActivityOption(value: string): boolean {
   return (
     value === GENERAL_ENQUIRY ||
     getPublishedActivities().some((activity) => activity.slug === value) ||
+    getPackageBySlug(value) !== undefined ||
     getPublishedDestinations().some((destination) => destination.slug === value)
   );
 }

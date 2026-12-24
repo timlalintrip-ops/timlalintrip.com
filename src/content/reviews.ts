@@ -85,6 +85,12 @@ export const guestReviews: GuestReview[] = [
   },
 ];
 
+/** Reviews ordered by how many of the given activities they mention, for package pages. */
+export function getReviewsForActivities(slugs: string[], limit = 3): GuestReview[] {
+  const matches = (review: GuestReview) => review.activitySlugs.filter((slug) => slugs.includes(slug)).length;
+  return [...guestReviews].sort((a, b) => matches(b) - matches(a)).slice(0, limit);
+}
+
 /** Reviews that mention the activity, topped up with general reviews so every page shows some. */
 export function getReviewsForActivity(slug: string, limit = 3): GuestReview[] {
   const specific = guestReviews.filter((review) => review.activitySlugs.includes(slug));

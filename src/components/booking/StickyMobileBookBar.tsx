@@ -24,7 +24,10 @@ export function StickyMobileBookBar({
         <div className="min-w-0 flex-1">
           <p className="truncate text-sm font-semibold text-charcoal">{activityName}</p>
           {price ? (
-            <p className="truncate font-display text-lg font-semibold text-orange-deep">{price}</p>
+            <p className="truncate font-display text-lg font-semibold text-orange-deep">
+              {/* "From €30": the full wording is cut off next to the two buttons on phones. */}
+              {price.replace(" per person", "")}
+            </p>
           ) : (
             <p className="truncate text-xs text-muted">Price on enquiry · pay on arrival</p>
           )}

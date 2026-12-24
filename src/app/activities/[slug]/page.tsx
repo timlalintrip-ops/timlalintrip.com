@@ -8,6 +8,7 @@ import { StickyBookingCard } from "@/components/booking/StickyBookingCard";
 import { StickyMobileBookBar } from "@/components/booking/StickyMobileBookBar";
 import { WhatsAppAvailabilityButton } from "@/components/booking/WhatsAppAvailabilityButton";
 import { MeetingPointMap } from "@/components/activities/MeetingPointMap";
+import { PackageCard } from "@/components/packages/PackageCard";
 import { GoogleRating } from "@/components/reviews/GoogleRating";
 import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -23,6 +24,7 @@ import {
   getRelatedActivities,
 } from "@/content/activities";
 import { getGuidePath, getGuidesBySlugs } from "@/content/guides";
+import { getPackagesWithActivity } from "@/content/packages";
 import { getReviewsForActivity } from "@/content/reviews";
 import { buildMetadata, missingPageMetadata } from "@/lib/seo";
 import {
@@ -98,6 +100,7 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
   const faqs = activity.faqs ?? [];
   const reviews = getReviewsForActivity(activity.slug, 8);
   const isDunesActivity = activity.kind !== "day-trip";
+  const packages = getPackagesWithActivity(activity.slug).slice(0, 3);
 
   return (
     <>
@@ -268,6 +271,28 @@ export default async function ActivityPage({ params }: PageProps<"/activities/[s
           />
         </div>
       </div>
+
+      {packages.length > 0 && (
+        <section aria-labelledby="packages-title" className="border-t border-sand-line py-20 sm:py-28">
+          <div className="container-site">
+            <div className="mb-12 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+              <h2 id="packages-title" className="text-headline max-w-2xl font-semibold">
+                Packages with {activity.shortName.toLowerCase()}
+              </h2>
+              <ButtonLink href="/packages" variant="text" withArrow>
+                Compare all packages
+              </ButtonLink>
+            </div>
+            <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+              {packages.map((item) => (
+                <li key={item.slug}>
+                  <PackageCard item={item} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <ReviewsSection
         reviews={reviews}

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ActivityCard } from "@/components/activities/ActivityCard";
+import { PackageComparison } from "@/components/packages/PackageComparison";
+import { ButtonLink } from "@/components/ui/ButtonLink";
 import { BookingCta } from "@/components/booking/BookingCta";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHero } from "@/components/ui/PageHero";
@@ -13,6 +15,7 @@ import {
 } from "@/content/activities";
 import { getGuideBySlug, getGuidePath } from "@/content/guides";
 import { media } from "@/content/media";
+import { getPublishedPackages } from "@/content/packages";
 import { staticPageSeo } from "@/content/static-pages";
 import { buildMetadata } from "@/lib/seo";
 import { absoluteUrl } from "@/lib/site-config";
@@ -55,7 +58,7 @@ export default function ActivitiesPage() {
       />
       <PageHero
         eyebrow="Activities"
-        title="Activities in the Timlalin Dunes"
+        title="Timlalin Dunes Activities near Agadir"
         intro="Sandboarding, quad biking, buggy and camel rides, a canyon walk, sunset tea, Moroccan dinner or horse riding near Agadir — each experience shows a different side of the region. Dune activities near Tamri start from €10; you pay on arrival."
         breadcrumbs={breadcrumbs}
         image={media.activitiesHero}
@@ -170,6 +173,25 @@ export default function ActivitiesPage() {
               />
             ))}
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="compare-title" className="bg-sand-deep py-20 sm:py-28">
+        <div className="container-site">
+          <div className="mb-10 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div className="max-w-2xl">
+              <h2 id="compare-title" className="text-headline font-semibold">
+                Doing more than one? Take a package
+              </h2>
+              <p className="mt-5 text-lg leading-relaxed text-muted">
+                The same activities cost less together. All prices are per person, without hotel pickup.
+              </p>
+            </div>
+            <ButtonLink href="/packages" variant="outline-dark" withArrow className="self-start md:self-auto">
+              See the packages
+            </ButtonLink>
+          </div>
+          <PackageComparison packages={getPublishedPackages()} />
         </div>
       </section>
 
